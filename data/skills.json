@@ -29677,44 +29677,6 @@
     "archived": false
   },
   {
-    "id": "mediar-ai/terminator",
-    "name": "terminator",
-    "description": "playwright for windows computer use ",
-    "descriptionZh": "为Windows电脑使用场景设计的Playwright工具。",
-    "url": "https://github.com/mediar-ai/terminator",
-    "homepage": "https://t8r.tech/",
-    "stars": 1565,
-    "forks": 214,
-    "topics": [
-      "agent",
-      "agents",
-      "ai",
-      "llm",
-      "ml",
-      "native",
-      "py",
-      "rust",
-      "ts",
-      "vercel",
-      "vercel-ai-sdk"
-    ],
-    "language": "Rust",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "claude mcp add terminator \"npx -y terminator-mcp-agent@latest\"",
-    "lastCommit": "2026-06-02T01:03:12Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:14:52.297Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "kenryu42/cc-safety-net",
     "name": "cc-safety-net",
     "description": "A coding agent CLI hook that acts as a safety net, catching destructive git and filesystem commands before they execute. Supports Codex, Claude Code, OpenCode, Gemini CLI, Copilot CLI, Kimi Code and Pi.",
@@ -31057,6 +31019,44 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:16:03.677Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "mediar-ai/terminator",
+    "name": "terminator",
+    "description": "playwright for windows computer use ",
+    "descriptionZh": "为Windows电脑使用场景设计的Playwright工具。",
+    "url": "https://github.com/mediar-ai/terminator",
+    "homepage": "https://t8r.tech/",
+    "stars": 1565,
+    "forks": 214,
+    "topics": [
+      "agent",
+      "agents",
+      "ai",
+      "llm",
+      "ml",
+      "native",
+      "py",
+      "rust",
+      "ts",
+      "vercel",
+      "vercel-ai-sdk"
+    ],
+    "language": "Rust",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "claude mcp add terminator \"npx -y terminator-mcp-agent@latest\"",
+    "lastCommit": "2026-06-02T01:03:12Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:14:52.297Z",
     "featured": false,
     "archived": false
   },
@@ -79318,37 +79318,6 @@
     "archived": false
   },
   {
-    "id": "ferdousbhai/tasty-agent",
-    "name": "tasty-agent",
-    "description": "Let Claude manage your tastytrade portfolio.",
-    "descriptionZh": "让Claude管理你的tastytrade投资组合。",
-    "url": "https://github.com/ferdousbhai/tasty-agent",
-    "homepage": null,
-    "stars": 80,
-    "forks": 29,
-    "topics": [
-      "finance",
-      "investing",
-      "options",
-      "stocks",
-      "tastytrade",
-      "trading"
-    ],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npx @modelcontextprotocol/inspector uvx tasty-agent",
-    "lastCommit": "2026-06-01T14:35:15Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:14.905Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "tonywang-hub/mcp-cn-commerce",
     "name": "mcp-cn-commerce",
     "description": "Chinese e-commerce MCP servers — let AI agents read merchant business data (Ocean Engine, Douyin Shop, JD.com, Taobao, Pinduoduo). 电商经营数据 MCP 连接器。",
@@ -85000,31 +84969,6 @@
     "commits30d": 10,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:15:13.877Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "gotohuman/gotohuman-mcp-server",
-    "name": "gotohuman-mcp-server",
-    "description": "gotohuman-mcp-server",
-    "descriptionZh": "一个基于 MCP 协议的人工智能代理服务器，可让 AI 模型通过自然语言调用 GoToHuman 功能，实现人工审批与干预。",
-    "url": "https://github.com/gotohuman/gotohuman-mcp-server",
-    "homepage": null,
-    "stars": 53,
-    "forks": 11,
-    "topics": [],
-    "language": "JavaScript",
-    "category": "coding",
-    "platforms": [
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "npx @gotohuman/mcp-server",
-    "lastCommit": "2026-06-01T23:44:53Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:44.299Z",
     "featured": false,
     "archived": false
   },
@@ -93210,43 +93154,6 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:56.738Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "hypurrquant/perp-cli",
-    "name": "perp-cli",
-    "description": " Multi-DEX perpetual futures CLI + MCP server — Pacifica (Solana), Hyperliquid, Lighter (Ethereum). 18 MCP tools for AI-powered trading",
-    "descriptionZh": "多DEX永续合约CLI与MCP服务器，支持Pacifica（Solana）、Hyperliquid、Lighter（Ethereum），提供18个MCP工具用于AI驱动交易。",
-    "url": "https://github.com/hypurrquant/perp-cli",
-    "homepage": null,
-    "stars": 32,
-    "forks": 6,
-    "topics": [
-      "ai-agent",
-      "arbitrage",
-      "claude",
-      "cli",
-      "defi",
-      "ethereum",
-      "funding-rate",
-      "hyperliquid",
-      "mcp-server",
-      "perpetual-futures",
-      "solana",
-      "trading-cli"
-    ],
-    "language": "TypeScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g perp-cli       # global install",
-    "lastCommit": "2026-06-02T02:26:55Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:18.546Z",
     "featured": false,
     "archived": false
   },
@@ -105539,45 +105446,6 @@
     "archived": false
   },
   {
-    "id": "khalidsaidi/ragmap",
-    "name": "ragmap",
-    "description": "RAG MCP Registry Finder (RAGMap): subregistry API + MCP server + Firestore ingestion",
-    "descriptionZh": "RAG MCP Registry Finder (RAGMap)：子注册表API + MCP服务器 + Firestore数据导入。",
-    "url": "https://github.com/khalidsaidi/ragmap",
-    "homepage": "https://ragmap-api.web.app",
-    "stars": 5,
-    "forks": 2,
-    "topics": [
-      "agent-tools",
-      "claude",
-      "cursor",
-      "mcp",
-      "model-context-protocol",
-      "rag",
-      "registry",
-      "retrieval",
-      "subregistry",
-      "discovery",
-      "semantic-search",
-      "ai-agents",
-      "mcp-server",
-      "retrieval-augmented-generation"
-    ],
-    "language": "TypeScript",
-    "category": "ai-ml",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npx -y @khalidsaidi/ragmap-mcp@latest",
-    "lastCommit": "2026-06-01T18:40:49Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-29T14:28:37.743Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "j-east/pixel-surgeon-mcp",
     "name": "pixel-surgeon-mcp",
     "description": "MCP server for AI image generation via Google Gemini Flash Image. Style presets, interactive fix, multi-shot region repair.",
@@ -111836,31 +111704,6 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:17:01.845Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "jorkal-crypto/jorkal-nft-mcp",
-    "name": "jorkal-nft-mcp",
-    "description": "MCP server for Solana NFT market data — floor prices, listings, stats, wallet holdings. Powered by x402 micropayments.",
-    "descriptionZh": "Solana NFT 市场数据 MCP 服务器：地板价、挂单、统计、钱包持仓，由 x402 微支付驱动。",
-    "url": "https://github.com/jorkal-crypto/jorkal-nft-mcp",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": "JavaScript",
-    "category": "content",
-    "platforms": [
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "curl -X POST https://jorkal-nft-mcp.vercel.app/mcp \\",
-    "lastCommit": "2026-06-01T08:52:36Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:17:02.817Z",
     "featured": false,
     "archived": false
   },
@@ -119339,30 +119182,6 @@
     "archived": false
   },
   {
-    "id": "michael2150/flamerobin-mcp-server",
-    "name": "flamerobin-mcp-server",
-    "description": "flamerobin-mcp-server",
-    "descriptionZh": "FlameRobin MCP 服务器，用于通过模型上下文协议（MCP）与 Firebird 数据库交互。",
-    "url": "https://github.com/Michael2150/flamerobin-mcp-server",
-    "homepage": null,
-    "stars": 2,
-    "forks": 1,
-    "topics": [],
-    "language": "C#",
-    "category": "data",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-01T21:22:00Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:22.123Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "fradser/mcp-server-apple-events",
     "name": "mcp-server-apple-events",
     "description": "MCP server providing native macOS integration with Apple Reminders and Calendar via EventKit",
@@ -124067,6 +123886,37 @@
     "archived": false
   },
   {
+    "id": "ferdousbhai/tasty-agent",
+    "name": "tasty-agent",
+    "description": "Let Claude manage your tastytrade portfolio.",
+    "descriptionZh": "让Claude管理你的tastytrade投资组合。",
+    "url": "https://github.com/ferdousbhai/tasty-agent",
+    "homepage": null,
+    "stars": 80,
+    "forks": 29,
+    "topics": [
+      "finance",
+      "investing",
+      "options",
+      "stocks",
+      "tastytrade",
+      "trading"
+    ],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npx @modelcontextprotocol/inspector uvx tasty-agent",
+    "lastCommit": "2026-06-01T14:35:15Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:14.905Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "wise-vision/ros2_mcp",
     "name": "ros2_mcp",
     "description": "Advanced MCP Server ROS 2 bridging AI agents straight into robotics",
@@ -125311,6 +125161,31 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:16:11.854Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "gotohuman/gotohuman-mcp-server",
+    "name": "gotohuman-mcp-server",
+    "description": "gotohuman-mcp-server",
+    "descriptionZh": "一个基于 MCP 协议的人工智能代理服务器，可让 AI 模型通过自然语言调用 GoToHuman 功能，实现人工审批与干预。",
+    "url": "https://github.com/gotohuman/gotohuman-mcp-server",
+    "homepage": null,
+    "stars": 53,
+    "forks": 11,
+    "topics": [],
+    "language": "JavaScript",
+    "category": "coding",
+    "platforms": [
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "npx @gotohuman/mcp-server",
+    "lastCommit": "2026-06-01T23:44:53Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:44.299Z",
     "featured": false,
     "archived": false
   },
@@ -130654,6 +130529,43 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:33.059Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "hypurrquant/perp-cli",
+    "name": "perp-cli",
+    "description": " Multi-DEX perpetual futures CLI + MCP server — Pacifica (Solana), Hyperliquid, Lighter (Ethereum). 18 MCP tools for AI-powered trading",
+    "descriptionZh": "多DEX永续合约CLI与MCP服务器，支持Pacifica（Solana）、Hyperliquid、Lighter（Ethereum），提供18个MCP工具用于AI驱动交易。",
+    "url": "https://github.com/hypurrquant/perp-cli",
+    "homepage": null,
+    "stars": 32,
+    "forks": 6,
+    "topics": [
+      "ai-agent",
+      "arbitrage",
+      "claude",
+      "cli",
+      "defi",
+      "ethereum",
+      "funding-rate",
+      "hyperliquid",
+      "mcp-server",
+      "perpetual-futures",
+      "solana",
+      "trading-cli"
+    ],
+    "language": "TypeScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g perp-cli       # global install",
+    "lastCommit": "2026-06-02T02:26:55Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:18.546Z",
     "featured": false,
     "archived": false
   },
@@ -143268,6 +143180,45 @@
     "archived": false
   },
   {
+    "id": "khalidsaidi/ragmap",
+    "name": "ragmap",
+    "description": "RAG MCP Registry Finder (RAGMap): subregistry API + MCP server + Firestore ingestion",
+    "descriptionZh": "RAG MCP Registry Finder (RAGMap)：子注册表API + MCP服务器 + Firestore数据导入。",
+    "url": "https://github.com/khalidsaidi/ragmap",
+    "homepage": "https://ragmap-api.web.app",
+    "stars": 5,
+    "forks": 2,
+    "topics": [
+      "agent-tools",
+      "claude",
+      "cursor",
+      "mcp",
+      "model-context-protocol",
+      "rag",
+      "registry",
+      "retrieval",
+      "subregistry",
+      "discovery",
+      "semantic-search",
+      "ai-agents",
+      "mcp-server",
+      "retrieval-augmented-generation"
+    ],
+    "language": "TypeScript",
+    "category": "ai-ml",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npx -y @khalidsaidi/ragmap-mcp@latest",
+    "lastCommit": "2026-06-01T18:40:49Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-29T14:28:37.743Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "flowzap-xyz/flowzap-mcp",
     "name": "flowzap-mcp",
     "description": "MCP server for FlowZap - Create workflow diagrams via AI assistants",
@@ -150967,6 +150918,31 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:15:25.344Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "jorkal-crypto/jorkal-nft-mcp",
+    "name": "jorkal-nft-mcp",
+    "description": "MCP server for Solana NFT market data — floor prices, listings, stats, wallet holdings. Powered by x402 micropayments.",
+    "descriptionZh": "Solana NFT 市场数据 MCP 服务器：地板价、挂单、统计、钱包持仓，由 x402 微支付驱动。",
+    "url": "https://github.com/jorkal-crypto/jorkal-nft-mcp",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "JavaScript",
+    "category": "content",
+    "platforms": [
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "curl -X POST https://jorkal-nft-mcp.vercel.app/mcp \\",
+    "lastCommit": "2026-06-01T08:52:36Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:17:02.817Z",
     "featured": false,
     "archived": false
   },
@@ -161422,6 +161398,30 @@
     "firstSeen": "2026-07-01T02:59:01.593Z",
     "featured": false,
     "archived": true
+  },
+  {
+    "id": "michael2150/flamerobin-mcp-server",
+    "name": "flamerobin-mcp-server",
+    "description": "flamerobin-mcp-server",
+    "descriptionZh": "FlameRobin MCP 服务器，用于通过模型上下文协议（MCP）与 Firebird 数据库交互。",
+    "url": "https://github.com/Michael2150/flamerobin-mcp-server",
+    "homepage": null,
+    "stars": 2,
+    "forks": 1,
+    "topics": [],
+    "language": "C#",
+    "category": "data",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-01T21:22:00Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:22.123Z",
+    "featured": false,
+    "archived": false
   },
   {
     "id": "aletaindex/aletaindex-fin-narratives",
