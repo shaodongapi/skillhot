@@ -94735,35 +94735,6 @@
     "archived": false
   },
   {
-    "id": "isdaniel/pgtuner_mcp",
-    "name": "pgtuner_mcp",
-    "description": "provides AI-powered PostgreSQL performance tuning capabilities.",
-    "descriptionZh": "基于AI的PostgreSQL性能调优工具，自动分析并优化数据库配置与查询效率。",
-    "url": "https://github.com/isdaniel/pgtuner_mcp",
-    "homepage": null,
-    "stars": 25,
-    "forks": 6,
-    "topics": [
-      "ai",
-      "mcp-server",
-      "python",
-      "python3"
-    ],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install pgtuner_mcp",
-    "lastCommit": "2026-06-02T10:03:09Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:28.349Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "kashyap-ai-ml-solutions/webex-messaging-mcp-server",
     "name": "webex-messaging-mcp-server",
     "description": "A Model Context Protocol (MCP) server that provides AI assistants with comprehensive access to Cisco Webex messaging capabilities.",
@@ -107359,32 +107330,6 @@
     "archived": false
   },
   {
-    "id": "sf1nx/x402station-mcp",
-    "name": "x402station-mcp",
-    "description": "MCP adapter (x402station-mcp on npm) + AgentKit action provider + consumer-side demo agent for x402station — pre-flight oracle for x402 endpoints. Backend (signal logic, ingest pipeline, probe history) stays private.",
-    "descriptionZh": "MCP适配器（npm上为x402station-mcp）+ AgentKit动作提供者 + x402station消费者端演示代理——x402端点的预检预言机。后端（信号逻辑、摄取管道、探测历史）保持私有。",
-    "url": "https://github.com/sF1nX/x402station-mcp",
-    "homepage": "https://x402station.io",
-    "stars": 3,
-    "forks": 0,
-    "topics": [],
-    "language": "JavaScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g x402station-mcp",
-    "lastCommit": "2026-06-02T05:51:47Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-29T14:29:01.529Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "supertrained/rhumb",
     "name": "rhumb",
     "description": "Agent gateway for external tools — Rhumb Index scores services; Rhumb Resolve routes supported capability calls through governed execution rails.",
@@ -108766,31 +108711,6 @@
     "archived": false
   },
   {
-    "id": "freelexho/power-bi-mcp",
-    "name": "power-bi-mcp",
-    "description": "power-bi-mcp",
-    "descriptionZh": "一个将Power BI与MCP协议集成的服务器，支持通过自然语言查询数据集、获取DAX度量值及报表可视化信息。",
-    "url": "https://github.com/FreelexHo/power-bi-mcp",
-    "homepage": null,
-    "stars": 2,
-    "forks": 0,
-    "topics": [],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "pip install -e .",
-    "lastCommit": "2026-06-02T05:09:28Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:36.931Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "jungle-grid/mcp-server",
     "name": "mcp-server",
     "description": "MCP server for Jungle Grid lets agents submit, monitor, and retrieve logs from AI workloads.",
@@ -109239,30 +109159,6 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-23T02:19:21.233Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "metoro-io/metoro-mcp-server",
-    "name": "metoro-mcp-server",
-    "description": "Metoro MCP Server",
-    "descriptionZh": "Metoro MCP 服务器，用于查询和监控 Kubernetes 集群运行时环境，支持自然语言交互。",
-    "url": "https://github.com/metoro-io/metoro-mcp-server",
-    "homepage": null,
-    "stars": 51,
-    "forks": 14,
-    "topics": [],
-    "language": "Go",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-02T10:49:51Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:49.730Z",
     "featured": false,
     "archived": false
   },
@@ -133317,6 +133213,35 @@
     "archived": false
   },
   {
+    "id": "isdaniel/pgtuner_mcp",
+    "name": "pgtuner_mcp",
+    "description": "provides AI-powered PostgreSQL performance tuning capabilities.",
+    "descriptionZh": "基于AI的PostgreSQL性能调优工具，自动分析并优化数据库配置与查询效率。",
+    "url": "https://github.com/isdaniel/pgtuner_mcp",
+    "homepage": null,
+    "stars": 25,
+    "forks": 6,
+    "topics": [
+      "ai",
+      "mcp-server",
+      "python",
+      "python3"
+    ],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install pgtuner_mcp",
+    "lastCommit": "2026-06-02T10:03:09Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:28.349Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "jktfe/servemyapi",
     "name": "serveMyAPI",
     "description": "serveMyAPI",
@@ -145429,6 +145354,32 @@
     "archived": false
   },
   {
+    "id": "sf1nx/x402station-mcp",
+    "name": "x402station-mcp",
+    "description": "MCP adapter (x402station-mcp on npm) + AgentKit action provider + consumer-side demo agent for x402station — pre-flight oracle for x402 endpoints. Backend (signal logic, ingest pipeline, probe history) stays private.",
+    "descriptionZh": "MCP适配器（npm上为x402station-mcp）+ AgentKit动作提供者 + x402station消费者端演示代理——x402端点的预检预言机。后端（信号逻辑、摄取管道、探测历史）保持私有。",
+    "url": "https://github.com/sF1nX/x402station-mcp",
+    "homepage": "https://x402station.io",
+    "stars": 3,
+    "forks": 0,
+    "topics": [],
+    "language": "JavaScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g x402station-mcp",
+    "lastCommit": "2026-06-02T05:51:47Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-29T14:29:01.529Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "iprashantraj/mcp-discord-bridge",
     "name": "mcp-discord-bridge",
     "description": "AI assistant control a Discord server - reading messages, creating/deleting channels, sending messages ,All via the MCP protocol",
@@ -147382,6 +147333,31 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:18:46.255Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "freelexho/power-bi-mcp",
+    "name": "power-bi-mcp",
+    "description": "power-bi-mcp",
+    "descriptionZh": "一个将Power BI与MCP协议集成的服务器，支持通过自然语言查询数据集、获取DAX度量值及报表可视化信息。",
+    "url": "https://github.com/FreelexHo/power-bi-mcp",
+    "homepage": null,
+    "stars": 2,
+    "forks": 0,
+    "topics": [],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "pip install -e .",
+    "lastCommit": "2026-06-02T05:09:28Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:36.931Z",
     "featured": false,
     "archived": false
   },
@@ -149536,6 +149512,30 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:31.468Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "metoro-io/metoro-mcp-server",
+    "name": "metoro-mcp-server",
+    "description": "Metoro MCP Server",
+    "descriptionZh": "Metoro MCP 服务器，用于查询和监控 Kubernetes 集群运行时环境，支持自然语言交互。",
+    "url": "https://github.com/metoro-io/metoro-mcp-server",
+    "homepage": null,
+    "stars": 51,
+    "forks": 14,
+    "topics": [],
+    "language": "Go",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-02T10:49:51Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:49.730Z",
     "featured": false,
     "archived": false
   },
