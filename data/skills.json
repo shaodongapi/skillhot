@@ -50351,30 +50351,6 @@
     "archived": false
   },
   {
-    "id": "xeroapi/xero-mcp-server",
-    "name": "xero-mcp-server",
-    "description": "An MCP server that integrates with the MCP protocol. https://modelcontextprotocol.io/introduction",
-    "descriptionZh": "集成 MCP 协议的 MCP 服务器，提供标准化上下文交互能力。",
-    "url": "https://github.com/XeroAPI/xero-mcp-server",
-    "homepage": null,
-    "stars": 342,
-    "forks": 164,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "docs",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npm install",
-    "lastCommit": "2026-06-05T06:52:56Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:18:01.830Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "cesarandreslopez/sidekick-agent-hub",
     "name": "sidekick-agent-hub",
     "description": "See what your AI coding agent is doing. Multi-provider assistant & session monitor for VS Code and the terminal — inline completions, code transforms, and a full TUI dashboard tracking tokens, cost, and context across Claude Code, OpenCode, and Codex. Switch between multiple Claude Code and Codex accounts.",
@@ -64532,30 +64508,6 @@
     "archived": false
   },
   {
-    "id": "docker/hub-mcp",
-    "name": "hub-mcp",
-    "description": "Docker Hub MCP Server",
-    "descriptionZh": "Docker Hub MCP 服务器，用于通过 MCP 协议与 Docker Hub 交互，支持搜索镜像、管理仓库、查看标签等操作。",
-    "url": "https://github.com/docker/hub-mcp",
-    "homepage": null,
-    "stars": 159,
-    "forks": 101,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npm install",
-    "lastCommit": "2026-06-05T13:23:07Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:56.474Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "mailtrap/mailtrap-mcp",
     "name": "mailtrap-mcp",
     "description": "Official mailtrap.io MCP server",
@@ -67280,6 +67232,30 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:18:16.420Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "xeroapi/xero-mcp-server",
+    "name": "xero-mcp-server",
+    "description": "An MCP server that integrates with the MCP protocol. https://modelcontextprotocol.io/introduction",
+    "descriptionZh": "集成 MCP 协议的 MCP 服务器，提供标准化上下文交互能力。",
+    "url": "https://github.com/XeroAPI/xero-mcp-server",
+    "homepage": null,
+    "stars": 342,
+    "forks": 164,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "docs",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npm install",
+    "lastCommit": "2026-06-05T06:52:56Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:18:01.830Z",
     "featured": false,
     "archived": false
   },
@@ -105350,30 +105326,6 @@
     "archived": false
   },
   {
-    "id": "j-east/pixel-surgeon-mcp",
-    "name": "pixel-surgeon-mcp",
-    "description": "MCP server for AI image generation via Google Gemini Flash Image. Style presets, interactive fix, multi-shot region repair.",
-    "descriptionZh": "基于Google Gemini Flash Image的AI图像生成MCP服务器，支持风格预设、交互修复与多区域修复。",
-    "url": "https://github.com/j-east/pixel-surgeon-mcp",
-    "homepage": null,
-    "stars": 5,
-    "forks": 1,
-    "topics": [],
-    "language": "JavaScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npx pixel-surgeon-mcp",
-    "lastCommit": "2026-06-04T18:35:36Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:14:12.481Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "khglynn/spotify-bulk-actions-mcp",
     "name": "spotify-bulk-actions-mcp",
     "description": "MCP server for bulk Spotify operations - batch playlist creation with confidence scoring, library exports, CSV imports, and human-in-the-loop review for uncertain matches",
@@ -105801,33 +105753,6 @@
     "commits30d": 1,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:16:32.789Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "nazarkalytiuk/tarn",
-    "name": "tarn",
-    "description": "CLI-first API testing tool. YAML-defined tests, structured JSON output, built for AI-assisted workflows.",
-    "descriptionZh": "CLI优先的API测试工具，支持YAML定义测试、结构化JSON输出，专为AI辅助工作流设计。",
-    "url": "https://github.com/NazarKalytiuk/tarn",
-    "homepage": "https://nazarkalytiuk.github.io/tarn/",
-    "stars": 5,
-    "forks": 0,
-    "topics": [],
-    "language": "Rust",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "opencode",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "claude plugin install tarn@tarn",
-    "lastCommit": "2026-06-04T13:49:59Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:16:37.491Z",
     "featured": false,
     "archived": false
   },
@@ -108506,33 +108431,6 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:15:24.218Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "antonio-mello-ai/mcp-airflow",
-    "name": "mcp-airflow",
-    "description": "MCP server for airflow",
-    "descriptionZh": "Airflow 的 MCP 服务器，支持通过自然语言查询 DAG 运行状态、触发任务、获取日志等操作。",
-    "url": "https://github.com/antonio-mello-ai/mcp-airflow",
-    "homepage": null,
-    "stars": 2,
-    "forks": 0,
-    "topics": [
-      "felhen",
-      "mcp-server"
-    ],
-    "language": "Python",
-    "category": "office",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install mcp-airflow",
-    "lastCommit": "2026-06-04T19:12:31Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:34.728Z",
     "featured": false,
     "archived": false
   },
@@ -111483,30 +111381,6 @@
     "archived": false
   },
   {
-    "id": "equivault/equivault-mcp",
-    "name": "equivault-mcp",
-    "description": "MCP server for EquiVault — AI-powered equity research tools for Claude",
-    "descriptionZh": "EquiVault 的 MCP 服务器，为 Claude 提供 AI 驱动的股权研究工具。",
-    "url": "https://github.com/equivault/equivault-mcp",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npm install",
-    "lastCommit": "2026-06-04T21:23:49Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:17:12.847Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "falsifylab/falsifylab-alpha-mcp",
     "name": "falsifylab-alpha-mcp",
     "description": "13 live finance MCP tools for AI coding agents (Cursor, Claude Code, Cline, Windsurf). SEC insider clusters, 8-K filings, ETF flows, DeFi yields, Polymarket whales, onchain smart wallets, confluence signals, earnings drift, token unlocks, Fed comm radar. Free tier no signup.",
@@ -111590,30 +111464,6 @@
     "commits30d": 1,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-12T02:16:36.084Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "kinance/circle-agent-stack-mcp",
-    "name": "circle-agent-stack-mcp",
-    "description": "MCP server for Circle Agent Stack — wallet management, USDC transfers, and x402 nanopayments via tool calls",
-    "descriptionZh": "MCP 服务器用于 Circle Agent Stack，支持钱包管理、USDC 转账及通过工具调用实现 x402 微支付。",
-    "url": "https://github.com/kinance/circle-agent-stack-mcp",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npx circle-agent-stack-mcp",
-    "lastCommit": "2026-06-04T13:48:04Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:17:22.496Z",
     "featured": false,
     "archived": false
   },
@@ -116115,6 +115965,30 @@
     "commits30d": 2,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:16:39.499Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "docker/hub-mcp",
+    "name": "hub-mcp",
+    "description": "Docker Hub MCP Server",
+    "descriptionZh": "Docker Hub MCP 服务器，用于通过 MCP 协议与 Docker Hub 交互，支持搜索镜像、管理仓库、查看标签等操作。",
+    "url": "https://github.com/docker/hub-mcp",
+    "homepage": null,
+    "stars": 159,
+    "forks": 101,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npm install",
+    "lastCommit": "2026-06-05T13:23:07Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:56.474Z",
     "featured": false,
     "archived": false
   },
@@ -142947,6 +142821,57 @@
     "archived": false
   },
   {
+    "id": "j-east/pixel-surgeon-mcp",
+    "name": "pixel-surgeon-mcp",
+    "description": "MCP server for AI image generation via Google Gemini Flash Image. Style presets, interactive fix, multi-shot region repair.",
+    "descriptionZh": "基于Google Gemini Flash Image的AI图像生成MCP服务器，支持风格预设、交互修复与多区域修复。",
+    "url": "https://github.com/j-east/pixel-surgeon-mcp",
+    "homepage": null,
+    "stars": 5,
+    "forks": 1,
+    "topics": [],
+    "language": "JavaScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npx pixel-surgeon-mcp",
+    "lastCommit": "2026-06-04T18:35:36Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:14:12.481Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "nazarkalytiuk/tarn",
+    "name": "tarn",
+    "description": "CLI-first API testing tool. YAML-defined tests, structured JSON output, built for AI-assisted workflows.",
+    "descriptionZh": "CLI优先的API测试工具，支持YAML定义测试、结构化JSON输出，专为AI辅助工作流设计。",
+    "url": "https://github.com/NazarKalytiuk/tarn",
+    "homepage": "https://nazarkalytiuk.github.io/tarn/",
+    "stars": 5,
+    "forks": 0,
+    "topics": [],
+    "language": "Rust",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "opencode",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "claude plugin install tarn@tarn",
+    "lastCommit": "2026-06-04T13:49:59Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:16:37.491Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "jasonwilbur/cloud-cost-mcp",
     "name": "cloud-cost-mcp",
     "description": "Model Context Protocol server for Cloud Infrastructure pricing information",
@@ -147249,6 +147174,33 @@
     "archived": false
   },
   {
+    "id": "antonio-mello-ai/mcp-airflow",
+    "name": "mcp-airflow",
+    "description": "MCP server for airflow",
+    "descriptionZh": "Airflow 的 MCP 服务器，支持通过自然语言查询 DAG 运行状态、触发任务、获取日志等操作。",
+    "url": "https://github.com/antonio-mello-ai/mcp-airflow",
+    "homepage": null,
+    "stars": 2,
+    "forks": 0,
+    "topics": [
+      "felhen",
+      "mcp-server"
+    ],
+    "language": "Python",
+    "category": "office",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install mcp-airflow",
+    "lastCommit": "2026-06-04T19:12:31Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:34.728Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "freelexho/power-bi-mcp",
     "name": "power-bi-mcp",
     "description": "power-bi-mcp",
@@ -150869,6 +150821,54 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:15:25.344Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "equivault/equivault-mcp",
+    "name": "equivault-mcp",
+    "description": "MCP server for EquiVault — AI-powered equity research tools for Claude",
+    "descriptionZh": "EquiVault 的 MCP 服务器，为 Claude 提供 AI 驱动的股权研究工具。",
+    "url": "https://github.com/equivault/equivault-mcp",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npm install",
+    "lastCommit": "2026-06-04T21:23:49Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:17:12.847Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "kinance/circle-agent-stack-mcp",
+    "name": "circle-agent-stack-mcp",
+    "description": "MCP server for Circle Agent Stack — wallet management, USDC transfers, and x402 nanopayments via tool calls",
+    "descriptionZh": "MCP 服务器用于 Circle Agent Stack，支持钱包管理、USDC 转账及通过工具调用实现 x402 微支付。",
+    "url": "https://github.com/kinance/circle-agent-stack-mcp",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npx circle-agent-stack-mcp",
+    "lastCommit": "2026-06-04T13:48:04Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:17:22.496Z",
     "featured": false,
     "archived": false
   },
