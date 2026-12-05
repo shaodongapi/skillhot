@@ -12660,36 +12660,6 @@
     "archived": false
   },
   {
-    "id": "punkpeye/awesome-mcp-clients",
-    "name": "awesome-mcp-clients",
-    "description": "A collection of MCP clients.",
-    "descriptionZh": "MCP 客户端集合。",
-    "url": "https://github.com/punkpeye/awesome-mcp-clients",
-    "homepage": "https://glama.ai/mcp/clients",
-    "stars": 6532,
-    "forks": 616,
-    "topics": [
-      "clients",
-      "mcp"
-    ],
-    "language": null,
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "pip install fastchat-mcp",
-    "lastCommit": "2026-06-07T18:57:48Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-28T04:12:50.472Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "genkit-ai/genkit",
     "name": "genkit",
     "description": "Open-source framework for building AI-powered apps in JavaScript, Go, and Python, built and used in production by Google",
@@ -12945,6 +12915,36 @@
     "commits30d": 4,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-03T02:26:04.701Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "punkpeye/awesome-mcp-clients",
+    "name": "awesome-mcp-clients",
+    "description": "A collection of MCP clients.",
+    "descriptionZh": "MCP 客户端集合。",
+    "url": "https://github.com/punkpeye/awesome-mcp-clients",
+    "homepage": "https://glama.ai/mcp/clients",
+    "stars": 6532,
+    "forks": 616,
+    "topics": [
+      "clients",
+      "mcp"
+    ],
+    "language": null,
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "pip install fastchat-mcp",
+    "lastCommit": "2026-06-07T18:57:48Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-28T04:12:50.472Z",
     "featured": false,
     "archived": false
   },
@@ -67205,37 +67205,6 @@
     "archived": false
   },
   {
-    "id": "tacticlaunch/mcp-linear",
-    "name": "mcp-linear",
-    "description": "MCP server that enables AI assistants to interact with Linear project management system through natural language, allowing users to retrieve, create, and update issues, projects, and teams.",
-    "descriptionZh": "基于MCP协议，让AI助手通过自然语言与Linear项目管理交互，支持检索、创建和更新问题、项目及团队。",
-    "url": "https://github.com/tacticlaunch/mcp-linear",
-    "homepage": null,
-    "stars": 143,
-    "forks": 34,
-    "topics": [
-      "claude",
-      "cursor",
-      "linear",
-      "mcp"
-    ],
-    "language": "TypeScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npx add-mcp @tacticlaunch/mcp-linear --env LINEAR_API_TOKEN=YOUR_LINEAR_API_TOKEN",
-    "lastCommit": "2026-06-07T13:05:31Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:18:16.420Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "xeroapi/xero-mcp-server",
     "name": "xero-mcp-server",
     "description": "An MCP server that integrates with the MCP protocol. https://modelcontextprotocol.io/introduction",
@@ -88710,48 +88679,6 @@
     "archived": false
   },
   {
-    "id": "touchpoint-labs/touchpoint",
-    "name": "Touchpoint",
-    "description": "Give your AI agent eyes and hands on any desktop — cross-platform accessibility API with MCP server",
-    "descriptionZh": "跨平台桌面无障碍API与MCP服务器，为AI代理赋予操作任何桌面的视觉与交互能力。",
-    "url": "https://github.com/Touchpoint-Labs/Touchpoint",
-    "homepage": null,
-    "stars": 42,
-    "forks": 2,
-    "topics": [
-      "accessibility",
-      "ai",
-      "ai-agent",
-      "ai-agents",
-      "automation",
-      "cdp",
-      "claude",
-      "computer-use",
-      "cross-platform",
-      "cursor-ai",
-      "desktop-automation",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "openclaw",
-      "python",
-      "ui-automation"
-    ],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "pip install touchpoint-py",
-    "lastCommit": "2026-06-08T02:20:52Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:14:55.420Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "religa/multi_mcp",
     "name": "multi_mcp",
     "description": "Multi-Model chat, code review and analysis MCP Server for Claude Code",
@@ -101453,37 +101380,6 @@
     "archived": false
   },
   {
-    "id": "khan2a/telephony-mcp-server",
-    "name": "telephony-mcp-server",
-    "description": "A very simple no-fuss minimalist MCP Server with telephony tools like voice call and sms. This MCP Server can be integrated with LLM applications. Vonage API is used for calls, SMS, Speech-to-Text and Speech Recognition.",
-    "descriptionZh": "极简MCP服务器，集成语音通话与短信功能，可对接LLM应用，使用Vonage API实现通话、短信、语音转文字及语音识别。",
-    "url": "https://github.com/khan2a/telephony-mcp-server",
-    "homepage": null,
-    "stars": 13,
-    "forks": 5,
-    "topics": [
-      "mcp",
-      "mcp-server",
-      "python",
-      "telephony",
-      "vonage",
-      "vonage-voice"
-    ],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install -r requirements.txt",
-    "lastCommit": "2026-06-07T14:00:23Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:06.063Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "izzzzzi/codewiki-mcp",
     "name": "codewiki-mcp",
     "description": "MCP server for codewiki.google — search, fetch docs, and ask questions about any open-source repo",
@@ -102930,37 +102826,6 @@
     "commits30d": 2,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:15:47.744Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "kimwwk/repocrunch",
-    "name": "repocrunch",
-    "description": "Deterministic analyzer that turns GitHub repos into structured JSON",
-    "descriptionZh": "将 GitHub 仓库转换为结构化 JSON 的确定性分析器。",
-    "url": "https://github.com/kimwwk/repocrunch",
-    "homepage": "https://pypi.org/project/repocrunch/",
-    "stars": 9,
-    "forks": 1,
-    "topics": [
-      "cli",
-      "code-analysis",
-      "developer-tools",
-      "github",
-      "json",
-      "static-analysis"
-    ],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "pip install repocrunch",
-    "lastCommit": "2026-06-07T21:14:21Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:16:08.914Z",
     "featured": false,
     "archived": false
   },
@@ -111325,46 +111190,6 @@
     "archived": false
   },
   {
-    "id": "lightspeedplusone/invovate-mcp-server",
-    "name": "invovate-mcp-server",
-    "description": "MCP server for the Invovate invoice API — generate PDF, JSON & UBL 2.1 invoices in 11 languages from AI agents (Claude Desktop, Cursor, Windsurf).",
-    "descriptionZh": "MCP 服务器对接 Invovate 发票 API，支持从 AI 代理（Claude Desktop、Cursor、Windsurf）生成 11 种语言的 PDF、JSON 和 UBL 2.1 发票。",
-    "url": "https://github.com/LightSpeedPlusOne/invovate-mcp-server",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "ai-agents",
-      "claude",
-      "cursor",
-      "invoice",
-      "invoice-api",
-      "mcp",
-      "model-context-protocol",
-      "pdf",
-      "ubl",
-      "e-invoicing",
-      "json-to-pdf",
-      "mcp-server",
-      "no-signup",
-      "pdf-invoice"
-    ],
-    "language": "JavaScript",
-    "category": "ai-ml",
-    "platforms": [
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "git clone https://github.com/LightSpeedPlusOne/invovate-mcp-server.git",
-    "lastCommit": "2026-06-07T20:43:18Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:17:26.745Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "yoelbassin/gr-mcp",
     "name": "gr-mcp",
     "description": "MCP server for GNU Radio",
@@ -119287,32 +119112,6 @@
     "archived": false
   },
   {
-    "id": "chopmob-cloud/algovoi-platform-adapters",
-    "name": "AlgoVoi-Platform-Adapters",
-    "description": "AlgoVoi apps & adapters — ecommerce, marketplace, AI-agent, and no-code integrations for the AlgoVoi x402 multi-chain payment gateway. Apache-2.0.",
-    "descriptionZh": "AlgoVoi 应用与适配器，为 x402 多链支付网关提供电商、市场、AI 代理及无代码集成。Apache-2.0 许可。",
-    "url": "https://github.com/chopmob-cloud/AlgoVoi-Platform-Adapters",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-07T17:42:34Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:17:08.713Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "asicojp/registep-mcp",
     "name": "registep-mcp",
     "description": "Registep MCP Server - AI-powered POS & sales analytics for Claude Code, Cursor, and other MCP clients",
@@ -119681,6 +119480,37 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:15:21.177Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "tacticlaunch/mcp-linear",
+    "name": "mcp-linear",
+    "description": "MCP server that enables AI assistants to interact with Linear project management system through natural language, allowing users to retrieve, create, and update issues, projects, and teams.",
+    "descriptionZh": "基于MCP协议，让AI助手通过自然语言与Linear项目管理交互，支持检索、创建和更新问题、项目及团队。",
+    "url": "https://github.com/tacticlaunch/mcp-linear",
+    "homepage": null,
+    "stars": 143,
+    "forks": 34,
+    "topics": [
+      "claude",
+      "cursor",
+      "linear",
+      "mcp"
+    ],
+    "language": "TypeScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npx add-mcp @tacticlaunch/mcp-linear --env LINEAR_API_TOKEN=YOUR_LINEAR_API_TOKEN",
+    "lastCommit": "2026-06-07T13:05:31Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:18:16.420Z",
     "featured": false,
     "archived": false
   },
@@ -127412,6 +127242,48 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:15:23.854Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "touchpoint-labs/touchpoint",
+    "name": "Touchpoint",
+    "description": "Give your AI agent eyes and hands on any desktop — cross-platform accessibility API with MCP server",
+    "descriptionZh": "跨平台桌面无障碍API与MCP服务器，为AI代理赋予操作任何桌面的视觉与交互能力。",
+    "url": "https://github.com/Touchpoint-Labs/Touchpoint",
+    "homepage": null,
+    "stars": 42,
+    "forks": 2,
+    "topics": [
+      "accessibility",
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "automation",
+      "cdp",
+      "claude",
+      "computer-use",
+      "cross-platform",
+      "cursor-ai",
+      "desktop-automation",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "openclaw",
+      "python",
+      "ui-automation"
+    ],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "pip install touchpoint-py",
+    "lastCommit": "2026-06-08T02:20:52Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:14:55.420Z",
     "featured": false,
     "archived": false
   },
@@ -136771,6 +136643,37 @@
     "archived": false
   },
   {
+    "id": "khan2a/telephony-mcp-server",
+    "name": "telephony-mcp-server",
+    "description": "A very simple no-fuss minimalist MCP Server with telephony tools like voice call and sms. This MCP Server can be integrated with LLM applications. Vonage API is used for calls, SMS, Speech-to-Text and Speech Recognition.",
+    "descriptionZh": "极简MCP服务器，集成语音通话与短信功能，可对接LLM应用，使用Vonage API实现通话、短信、语音转文字及语音识别。",
+    "url": "https://github.com/khan2a/telephony-mcp-server",
+    "homepage": null,
+    "stars": 13,
+    "forks": 5,
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "python",
+      "telephony",
+      "vonage",
+      "vonage-voice"
+    ],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install -r requirements.txt",
+    "lastCommit": "2026-06-07T14:00:23Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:06.063Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "carloshpdoc/memorydetective",
     "name": "memorydetective",
     "description": "MCP server for iOS leak hunting and performance investigation. 28 MCP tools, 34-pattern retain-cycle classifier with Swift fixTemplate snippets, compareTracesByPattern for CI gating, SourceKit-LSP source bridging. Reads .memgraph and .trace files; macOS only.",
@@ -138482,6 +138385,37 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-07-02T02:51:03.914Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "kimwwk/repocrunch",
+    "name": "repocrunch",
+    "description": "Deterministic analyzer that turns GitHub repos into structured JSON",
+    "descriptionZh": "将 GitHub 仓库转换为结构化 JSON 的确定性分析器。",
+    "url": "https://github.com/kimwwk/repocrunch",
+    "homepage": "https://pypi.org/project/repocrunch/",
+    "stars": 9,
+    "forks": 1,
+    "topics": [
+      "cli",
+      "code-analysis",
+      "developer-tools",
+      "github",
+      "json",
+      "static-analysis"
+    ],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "pip install repocrunch",
+    "lastCommit": "2026-06-07T21:14:21Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:16:08.914Z",
     "featured": false,
     "archived": false
   },
@@ -150801,6 +150735,46 @@
     "archived": false
   },
   {
+    "id": "lightspeedplusone/invovate-mcp-server",
+    "name": "invovate-mcp-server",
+    "description": "MCP server for the Invovate invoice API — generate PDF, JSON & UBL 2.1 invoices in 11 languages from AI agents (Claude Desktop, Cursor, Windsurf).",
+    "descriptionZh": "MCP 服务器对接 Invovate 发票 API，支持从 AI 代理（Claude Desktop、Cursor、Windsurf）生成 11 种语言的 PDF、JSON 和 UBL 2.1 发票。",
+    "url": "https://github.com/LightSpeedPlusOne/invovate-mcp-server",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "ai-agents",
+      "claude",
+      "cursor",
+      "invoice",
+      "invoice-api",
+      "mcp",
+      "model-context-protocol",
+      "pdf",
+      "ubl",
+      "e-invoicing",
+      "json-to-pdf",
+      "mcp-server",
+      "no-signup",
+      "pdf-invoice"
+    ],
+    "language": "JavaScript",
+    "category": "ai-ml",
+    "platforms": [
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "git clone https://github.com/LightSpeedPlusOne/invovate-mcp-server.git",
+    "lastCommit": "2026-06-07T20:43:18Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:17:26.745Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "logitale/toreador-mcp-server",
     "name": "toreador-mcp-server",
     "description": "Official Model Context Protocol (MCP) server for Toreador — generate crypto QR codes and manage payment sessions from Claude Desktop, Cursor, ChatGPT and other MCP clients.",
@@ -162439,6 +162413,32 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:52.418Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "chopmob-cloud/algovoi-platform-adapters",
+    "name": "AlgoVoi-Platform-Adapters",
+    "description": "AlgoVoi apps & adapters — ecommerce, marketplace, AI-agent, and no-code integrations for the AlgoVoi x402 multi-chain payment gateway. Apache-2.0.",
+    "descriptionZh": "AlgoVoi 应用与适配器，为 x402 多链支付网关提供电商、市场、AI 代理及无代码集成。Apache-2.0 许可。",
+    "url": "https://github.com/chopmob-cloud/AlgoVoi-Platform-Adapters",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-07T17:42:34Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:17:08.713Z",
     "featured": false,
     "archived": false
   },
