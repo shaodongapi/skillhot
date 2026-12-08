@@ -50903,37 +50903,6 @@
     "archived": false
   },
   {
-    "id": "apache/doris-mcp-server",
-    "name": "doris-mcp-server",
-    "description": "Apache Doris MCP Server",
-    "descriptionZh": "Apache Doris MCP Server 是一个将 Apache Doris 数据库接入 MCP 协议的工具，支持自然语言查询、元数据管理和 SQL 执行。",
-    "url": "https://github.com/apache/doris-mcp-server",
-    "homepage": "https://doris.apache.org",
-    "stars": 319,
-    "forks": 89,
-    "topics": [
-      "lakehouse",
-      "mcp",
-      "olap",
-      "query-engine",
-      "real-time",
-      "ai"
-    ],
-    "language": "Python",
-    "category": "data",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "pip install doris-mcp-server",
-    "lastCommit": "2026-06-11T09:09:26Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:35.032Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "debugg-ai/debugg-ai-mcp",
     "name": "debugg-ai-mcp",
     "description": "Zero-Config, Fully AI-Managed End-to-End Testing for all code gen platforms.",
@@ -70102,40 +70071,6 @@
     "archived": false
   },
   {
-    "id": "sverrirsig/claude-control",
-    "name": "claude-control",
-    "description": "macOS desktop dashboard for monitoring and managing multiple Claude Code sessions",
-    "descriptionZh": "macOS 桌面仪表盘，用于监控和管理多个 Claude Code 会话。",
-    "url": "https://github.com/sverrirsig/claude-control",
-    "homepage": null,
-    "stars": 128,
-    "forks": 15,
-    "topics": [
-      "claude-code",
-      "dashboard",
-      "developer-tools",
-      "electron",
-      "macos",
-      "nextjs",
-      "terminal",
-      "typescript"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install",
-    "lastCommit": "2026-06-10T14:03:20Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-20T02:33:13.676Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "juanmidev1/synapse-code-mcp",
     "name": "synapse-code-mcp",
     "description": "Model Context Protocol server for code intelligence. Lets AI assistants explore your codebase on demand — semantic context with dependency graphs, compressed symbol indexes for TypeScript/JavaScript, plus git diffs and ripgrep-powered search across any language.",
@@ -71527,6 +71462,37 @@
     "archived": false
   },
   {
+    "id": "apache/doris-mcp-server",
+    "name": "doris-mcp-server",
+    "description": "Apache Doris MCP Server",
+    "descriptionZh": "Apache Doris MCP Server 是一个将 Apache Doris 数据库接入 MCP 协议的工具，支持自然语言查询、元数据管理和 SQL 执行。",
+    "url": "https://github.com/apache/doris-mcp-server",
+    "homepage": "https://doris.apache.org",
+    "stars": 319,
+    "forks": 89,
+    "topics": [
+      "lakehouse",
+      "mcp",
+      "olap",
+      "query-engine",
+      "real-time",
+      "ai"
+    ],
+    "language": "Python",
+    "category": "data",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "pip install doris-mcp-server",
+    "lastCommit": "2026-06-11T09:09:26Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:35.032Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "webtoolbox/websitetoolbox-mcp",
     "name": "websitetoolbox-mcp",
     "description": "MCP server for Website Toolbox forum — exposes Categories, Topics, Posts, Users, and more via the Forum REST API",
@@ -72042,30 +72008,6 @@
     "commits30d": 28,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:16:08.429Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "integromat/make-mcp-server",
-    "name": "make-mcp-server",
-    "description": "Make MCP Server",
-    "descriptionZh": "基于 MCP 协议构建轻量级、模块化的服务器，支持多种传输方式与工具注册，便于集成 AI 应用。",
-    "url": "https://github.com/integromat/make-mcp-server",
-    "homepage": null,
-    "stars": 164,
-    "forks": 43,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-10T13:56:59Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:48.930Z",
     "featured": false,
     "archived": false
   },
@@ -76288,33 +76230,6 @@
     "archived": false
   },
   {
-    "id": "translated/lara-mcp",
-    "name": "lara-mcp",
-    "description": "lara-mcp",
-    "descriptionZh": "Lara MCP 是一个为 Laravel 应用提供模型上下文协议（MCP）支持的包，让 AI 助手能安全地读取和操作 Eloquent 模型数据。",
-    "url": "https://github.com/translated/lara-mcp",
-    "homepage": null,
-    "stars": 94,
-    "forks": 22,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "git clone https://github.com/translated/lara-mcp.git",
-    "lastCommit": "2026-06-11T09:06:31Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:18:44.745Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "hloiseau/mcp-gopls",
     "name": "mcp-gopls",
     "description": "Model Context Protocol (MCP) server for Go using gopls – LSP-powered analysis, tests, coverage, and tooling.",
@@ -76837,30 +76752,6 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:15:30.819Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "hechtcarmel/jetbrains-debugger-mcp-plugin",
-    "name": "jetbrains-debugger-mcp-plugin",
-    "description": "jetbrains-debugger-mcp-plugin",
-    "descriptionZh": "JetBrains IDE 调试器 MCP 插件，通过 MCP 协议将调试器功能暴露给 AI 助手，支持断点、变量查看与表达式求值。",
-    "url": "https://github.com/hechtcarmel/jetbrains-debugger-mcp-plugin",
-    "homepage": null,
-    "stars": 91,
-    "forks": 20,
-    "topics": [],
-    "language": "Kotlin",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "claude mcp add --transport http intellij-debugger http://127.0.0.1:29190/debugger-mcp/streamable-http --scope user",
-    "lastCommit": "2026-06-10T20:27:27Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:59.954Z",
     "featured": false,
     "archived": false
   },
@@ -77810,40 +77701,6 @@
     "commits30d": 2,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:14:48.675Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "lpigeon/unitree-go2-mcp-server",
-    "name": "unitree-go2-mcp-server",
-    "description": "The Unitree Go2 MCP Server is a server built on the MCP that enables users to control the Unitree Go2 robot using natural language commands interpreted by a LLM.",
-    "descriptionZh": "基于 MCP 构建的服务器，支持用户通过大模型理解的自然语言指令控制 Unitree Go2 机器人。",
-    "url": "https://github.com/lpigeon/unitree-go2-mcp-server",
-    "homepage": "https://github.com/lpigeon/unitree-go2-mcp-server",
-    "stars": 85,
-    "forks": 12,
-    "topics": [
-      "go2",
-      "go2-mcp-server",
-      "mcp",
-      "mcp-server",
-      "modelcontextprotocol",
-      "ros2",
-      "unitree",
-      "unitree-go2",
-      "unitree-go2-mcp-server"
-    ],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install uv",
-    "lastCommit": "2026-06-10T07:34:11Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:16:11.019Z",
     "featured": false,
     "archived": false
   },
@@ -82385,37 +82242,6 @@
     "archived": false
   },
   {
-    "id": "oschina/mcp-gitee",
-    "name": "mcp-gitee",
-    "description": "mcp-gitee is a Model Context Protocol (MCP) server implementation for Gitee. It provides a set of tools that interact with Gitee's API, allowing AI assistants to manage repository, issues, pull requests, etc.",
-    "descriptionZh": "mcp-gitee 是基于 Gitee API 的 MCP 服务器实现，提供仓库、Issue、Pull Request 等管理工具，让 AI 助手能够操作 Gitee 平台。",
-    "url": "https://github.com/oschina/mcp-gitee",
-    "homepage": null,
-    "stars": 62,
-    "forks": 16,
-    "topics": [
-      "gitee",
-      "mcp",
-      "mcp-server"
-    ],
-    "language": "Go",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "opencode",
-      "cline",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "git clone https://gitee.com/oschina/mcp-gitee.git",
-    "lastCommit": "2026-06-11T07:07:52Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:43.817Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "vgnshiyer/apple-books-mcp",
     "name": "apple-books-mcp",
     "description": "Apple Books MCP Server",
@@ -83116,39 +82942,6 @@
     "commits30d": 2,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:16:36.431Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "bh-rat/context-awesome",
-    "name": "context-awesome",
-    "description": "awesome-lists now available as CLI & MCP server for your agent.",
-    "descriptionZh": "awesome-lists 现已提供 CLI 和 MCP 服务器，供智能体使用。",
-    "url": "https://github.com/bh-rat/context-awesome",
-    "homepage": "https://www.context-awesome.com",
-    "stars": 57,
-    "forks": 10,
-    "topics": [
-      "agents",
-      "awesome",
-      "awesome-list",
-      "llm",
-      "mcp",
-      "mcp-server"
-    ],
-    "language": "TypeScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g context-awesome",
-    "lastCommit": "2026-06-10T06:29:13Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:18:05.020Z",
     "featured": false,
     "archived": false
   },
@@ -102259,38 +102052,6 @@
     "archived": false
   },
   {
-    "id": "educlopez/ccvitals",
-    "name": "ccvitals",
-    "description": "The prettiest statusline for Claude Code — pure bash, never blocks your prompt. Usage quota, context window, git status & more.",
-    "descriptionZh": "Claude Code 最美状态栏——纯 Bash 实现，不阻塞提示。显示使用配额、上下文窗口、Git 状态等。",
-    "url": "https://github.com/educlopez/ccvitals",
-    "homepage": null,
-    "stars": 8,
-    "forks": 0,
-    "topics": [
-      "anthropic",
-      "bash",
-      "claude",
-      "claude-code",
-      "cli",
-      "statusline",
-      "terminal"
-    ],
-    "language": "Shell",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "brew install educlopez/tap/ccvitals",
-    "lastCommit": "2026-06-10T18:35:35Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-07-03T02:26:11.046Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "alexanderclapp/clirank-mcp-server",
     "name": "clirank-mcp-server",
     "description": "MCP server for CLIRank - search, compare, and get docs for 420+ APIs ranked by AI-agent friendliness",
@@ -104984,54 +104745,6 @@
     "archived": false
   },
   {
-    "id": "jaspertvdm/mcp-server-gemini-bridge",
-    "name": "mcp-server-gemini-bridge",
-    "description": "MCP Server - Bridge to Google Gemini API. Part of HumoticaOS/SymbAIon ecosystem.",
-    "descriptionZh": "MCP 服务器，连接 Google Gemini API，属于 HumoticaOS/SymbAIon 生态系统的一部分。",
-    "url": "https://github.com/jaspertvdm/mcp-server-gemini-bridge",
-    "homepage": null,
-    "stars": 4,
-    "forks": 2,
-    "topics": [],
-    "language": "Dockerfile",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install mcp-server-gemini-bridge",
-    "lastCommit": "2026-06-10T06:04:24Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-29T14:28:29.989Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "jaspertvdm/mcp-server-ollama-bridge",
-    "name": "mcp-server-ollama-bridge",
-    "description": "MCP Server - Bridge to local Ollama LLM. Part of HumoticaOS/SymbAIon ecosystem.",
-    "descriptionZh": "MCP 服务器，连接本地 Ollama 大模型，属于 HumoticaOS/SymbAIon 生态系统。",
-    "url": "https://github.com/jaspertvdm/mcp-server-ollama-bridge",
-    "homepage": null,
-    "stars": 4,
-    "forks": 2,
-    "topics": [],
-    "language": "Dockerfile",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install mcp-server-ollama-bridge",
-    "lastCommit": "2026-06-10T06:03:25Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-29T14:28:31.004Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "ejwhite7/brandkit-mcp",
     "name": "brandkit-mcp",
     "description": "Open-source MCP server that gives AI tools native access to your company's design system — drop in your brand files, connect to Claude or any LLM tool",
@@ -105259,31 +104972,6 @@
     "archived": false
   },
   {
-    "id": "etbars/vibetrader-mcp",
-    "name": "vibetrader-mcp",
-    "description": "Official VibeTrader MCP server enabling AI agents to manage trading bots, portfolios, strategies, and market analysis via natural language.",
-    "descriptionZh": "VibeTrader 官方 MCP 服务器，让 AI 智能体通过自然语言管理交易机器人、投资组合、策略及市场分析。",
-    "url": "https://github.com/etbars/vibetrader-mcp",
-    "homepage": null,
-    "stars": 4,
-    "forks": 3,
-    "topics": [],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "pip install -r requirements.txt",
-    "lastCommit": "2026-06-10T21:58:05Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:13.746Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "goodmeta/intelligence-mcp",
     "name": "intelligence-mcp",
     "description": "MCP server for agent payments ecosystem intelligence. Scan, classify, and score opportunities.",
@@ -105357,32 +105045,6 @@
     "archived": false
   },
   {
-    "id": "indigoprotocol/indigo-mcp",
-    "name": "indigo-mcp",
-    "description": "MCP for connecting LLMs to Indigo Protocol data ",
-    "descriptionZh": "连接LLM与Indigo Protocol数据的MCP接口。",
-    "url": "https://github.com/IndigoProtocol/indigo-mcp",
-    "homepage": null,
-    "stars": 4,
-    "forks": 1,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g @indigoprotocol/indigo-mcp",
-    "lastCommit": "2026-06-10T17:35:06Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:19.965Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "asicojp/claudecodenavi-mcp",
     "name": "claudecodenavi-mcp",
     "description": "ClaudeCodeNavi MCP Server - Claude Code knowledge platform & marketplace",
@@ -105427,126 +105089,6 @@
     "commits30d": 1,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-04T02:23:17.781Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 代理设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 4,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-07-03T02:26:51.118Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 4,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-07-02T02:51:28.075Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 4,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-07-01T02:58:57.066Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，开源替代 Vercel x402-mcp。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 4,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:06.303Z",
     "featured": false,
     "archived": false
   },
@@ -106100,336 +105642,6 @@
     "archived": false
   },
   {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管x402 MCP支付层，专为AI智能体设计，是Vercel x402-mcp的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-22T02:11:23.641Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-21T02:12:13.299Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 代理设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-20T02:33:39.046Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-19T02:12:35.060Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 代理设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-18T01:59:59.073Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-17T02:15:03.936Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 代理设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-16T02:08:40.051Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管式 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-15T02:00:40.619Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-14T02:03:57.897Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，为 AI 代理提供开源替代方案，对标 Vercel x402-mcp。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-13T02:18:34.439Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-12T02:16:40.259Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "jhinresh/maiat-protocol",
     "name": "maiat-protocol",
     "description": "The trust layer for agentic commerce. Trust oracle for AI agents and tokens — powered by on-chain behavioral data, community reviews, and EAS attestations.",
@@ -106450,186 +105662,6 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:21.205Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-11T02:13:53.206Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 代理设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-10T02:25:47.242Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-09T02:25:01.527Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-08T02:14:14.314Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-07T02:38:22.530Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 5,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-06T02:42:28.800Z",
     "featured": false,
     "archived": false
   },
@@ -106677,30 +105709,6 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-03T02:26:09.989Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "jaspertvdm/mcp-server-openai-bridge",
-    "name": "mcp-server-openai-bridge",
-    "description": "MCP Server - Bridge to OpenAI API. Part of HumoticaOS/SymbAIon ecosystem.",
-    "descriptionZh": "MCP Server - 连接 OpenAI API 的桥梁，属于 HumoticaOS/SymbAIon 生态系统的一部分。",
-    "url": "https://github.com/jaspertvdm/mcp-server-openai-bridge",
-    "homepage": null,
-    "stars": 2,
-    "forks": 2,
-    "topics": [],
-    "language": "Dockerfile",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install mcp-server-openai-bridge",
-    "lastCommit": "2026-06-10T06:02:01Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-29T14:28:32.027Z",
     "featured": false,
     "archived": false
   },
@@ -107023,66 +106031,6 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:09.387Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 代理设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 4,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-05T02:40:17.160Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "up2itnow0822/agentpay-mcp",
-    "name": "agentpay-mcp",
-    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
-    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
-    "url": "https://github.com/up2itnow0822/agentpay-mcp",
-    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
-    "stars": 4,
-    "forks": 3,
-    "topics": [
-      "agentpay",
-      "ai-agents",
-      "mcp",
-      "payments",
-      "x402"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g agentpay-mcp",
-    "lastCommit": "2026-06-10T11:11:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-04T02:23:26.571Z",
     "featured": false,
     "archived": false
   },
@@ -107980,30 +106928,6 @@
     "archived": false
   },
   {
-    "id": "aidatanordic/alexandria-mcp",
-    "name": "Alexandria-mcp",
-    "description": "Semantic search over 4.6 million text chunks from 20,000 classical philosophy and humanities works. Built for AI agents using FastMCP.",
-    "descriptionZh": "基于FastMCP构建的AI代理语义搜索工具，覆盖2万部古典哲学与人文著作中的460万文本片段。",
-    "url": "https://github.com/AIDataNordic/Alexandria-mcp",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install -r requirements.txt",
-    "lastCommit": "2026-06-10T11:09:21Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:14:08.165Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "alexzavialov/travel-art-mcp",
     "name": "travel-art-mcp",
     "description": "Model Context Protocol server for travel.art — art-tourism data (biennales, art fairs, museum visitor guides) exposed to AI agents over MCP. Live at https://mcp.travel.art/",
@@ -108183,31 +107107,6 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:14:26.836Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "lyrenth/lyrenth-mcp",
-    "name": "lyrenth-mcp",
-    "description": "lyrenth-mcp",
-    "descriptionZh": "lyrenth-mcp：一个基于模型上下文协议（MCP）的通用工具集，支持文件系统、Git、Shell、浏览器、数据库等操作，可扩展集成多种服务。",
-    "url": "https://github.com/lyrenth/lyrenth-mcp",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": "JavaScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install",
-    "lastCommit": "2026-06-10T22:00:39Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:14:27.042Z",
     "featured": false,
     "archived": false
   },
@@ -108872,41 +107771,6 @@
     "archived": false
   },
   {
-    "id": "eliasfire617/crypto-market-data-mcp",
-    "name": "crypto-market-data-mcp",
-    "description": "Read-only crypto market data MCP server (price, funding rates, open interest, long/short, order book, candles) across major exchanges via CCXT.",
-    "descriptionZh": "只读加密货币市场数据 MCP 服务器，通过 CCXT 获取主要交易所的价格、资金费率、持仓量、多空比、订单簿和K线数据。",
-    "url": "https://github.com/eliasfire617/crypto-market-data-mcp",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "ai-agents",
-      "ccxt",
-      "crypto",
-      "funding-rate",
-      "market-data",
-      "mcp",
-      "model-context-protocol",
-      "trading"
-    ],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "cline",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "npx -y mcpize connect @eliasfire617/crypto-market-data --client claude",
-    "lastCommit": "2026-06-10T17:03:36Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:16:58.879Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "kk6bzb/signallord-mcp-server",
     "name": "signallord-mcp-server",
     "description": "MCP server for Signal Lord. Bitcoin regime detection intelligence for AI agents. Know which market regime you are in and the probabilities of what happens next.",
@@ -108997,31 +107861,6 @@
     "archived": false
   },
   {
-    "id": "douglasborthwick-crypto/mcp-server-insumer",
-    "name": "mcp-server-insumer",
-    "description": "MCP server for InsumerAPI — condition-based access infrastructure. 27 tools: attestation, wallet trust profiles, compliance, commerce. ECDSA-signed booleans across 37 chains. Never exposes balances.",
-    "descriptionZh": "MCP 服务器对接 InsumerAPI，提供基于条件的访问基础设施。包含 27 个工具：认证、钱包信任画像、合规、交易。支持 37 条链的 ECDSA 签名布尔值，永不暴露余额。",
-    "url": "https://github.com/douglasborthwick-crypto/mcp-server-insumer",
-    "homepage": null,
-    "stars": 1,
-    "forks": 1,
-    "topics": [],
-    "language": "JavaScript",
-    "category": "ai-ml",
-    "platforms": [
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "npm install insumer-verify",
-    "lastCommit": "2026-06-10T22:00:45Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:17:12.451Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "yoelbassin/gr-mcp",
     "name": "gr-mcp",
     "description": "MCP server for GNU Radio",
@@ -109080,31 +107919,6 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:17:14.022Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "helm-protocol/openttt-mcp",
-    "name": "openttt-mcp",
-    "description": "OpenTTT MCP Server — Proof-of-Time temporal attestation for AI agents",
-    "descriptionZh": "OpenTTT MCP 服务器 — 为 AI 智能体提供时间证明的时间戳认证。",
-    "url": "https://github.com/Helm-Protocol/openttt-mcp",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "claude mcp add ttt -- npx -y @helm-protocol/ttt-mcp@0.3.0",
-    "lastCommit": "2026-06-10T15:35:04Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:17:17.754Z",
     "featured": false,
     "archived": false
   },
@@ -115904,41 +114718,6 @@
     "archived": false
   },
   {
-    "id": "dissimilis/dirforge",
-    "name": "DirForge",
-    "description": "Simple, yet useful read-only directory browsing web app",
-    "descriptionZh": "简洁实用的只读目录浏览网页应用",
-    "url": "https://github.com/Dissimilis/DirForge",
-    "homepage": "https://dirforge.zenforge.eu/",
-    "stars": 4,
-    "forks": 0,
-    "topics": [
-      "docker",
-      "file-browser",
-      "file-sharing",
-      "homelab",
-      "mcp",
-      "mcp-server",
-      "nas",
-      "s3",
-      "self-hosted",
-      "webdav"
-    ],
-    "language": "C#",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-10T11:23:13Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:16:54.434Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "hashlock-tech/hashlock-mcp",
     "name": "hashlock-mcp",
     "description": "Atomic settlement layer for the agent economy. Sealed-bid RFQ + HTLC settlement, fused into one operation. Live on Ethereum and Sui; Bitcoin HTLC mainnet-ready (signet-validated). For AI agents (MCP-native) and institutional OTC desks.",
@@ -119389,6 +118168,40 @@
     "archived": false
   },
   {
+    "id": "sverrirsig/claude-control",
+    "name": "claude-control",
+    "description": "macOS desktop dashboard for monitoring and managing multiple Claude Code sessions",
+    "descriptionZh": "macOS 桌面仪表盘，用于监控和管理多个 Claude Code 会话。",
+    "url": "https://github.com/sverrirsig/claude-control",
+    "homepage": null,
+    "stars": 128,
+    "forks": 15,
+    "topics": [
+      "claude-code",
+      "dashboard",
+      "developer-tools",
+      "electron",
+      "macos",
+      "nextjs",
+      "terminal",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install",
+    "lastCommit": "2026-06-10T14:03:20Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-20T02:33:13.676Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "agentic-box/owlex",
     "name": "owlex",
     "description": "owlex",
@@ -119904,6 +118717,30 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:16:05.351Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "integromat/make-mcp-server",
+    "name": "make-mcp-server",
+    "description": "Make MCP Server",
+    "descriptionZh": "基于 MCP 协议构建轻量级、模块化的服务器，支持多种传输方式与工具注册，便于集成 AI 应用。",
+    "url": "https://github.com/integromat/make-mcp-server",
+    "homepage": null,
+    "stars": 164,
+    "forks": 43,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-10T13:56:59Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:48.930Z",
     "featured": false,
     "archived": false
   },
@@ -120455,6 +119292,33 @@
     "archived": false
   },
   {
+    "id": "translated/lara-mcp",
+    "name": "lara-mcp",
+    "description": "lara-mcp",
+    "descriptionZh": "Lara MCP 是一个为 Laravel 应用提供模型上下文协议（MCP）支持的包，让 AI 助手能安全地读取和操作 Eloquent 模型数据。",
+    "url": "https://github.com/translated/lara-mcp",
+    "homepage": null,
+    "stars": 94,
+    "forks": 22,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "git clone https://github.com/translated/lara-mcp.git",
+    "lastCommit": "2026-06-11T09:06:31Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:18:44.745Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "theralabs/legion-mcp",
     "name": "legion-mcp",
     "description": "A server that helps people access and query data in databases using the Legion Query Runner with Model Context Protocol (MCP) in Python.",
@@ -120553,6 +119417,30 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:18:06.411Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "hechtcarmel/jetbrains-debugger-mcp-plugin",
+    "name": "jetbrains-debugger-mcp-plugin",
+    "description": "jetbrains-debugger-mcp-plugin",
+    "descriptionZh": "JetBrains IDE 调试器 MCP 插件，通过 MCP 协议将调试器功能暴露给 AI 助手，支持断点、变量查看与表达式求值。",
+    "url": "https://github.com/hechtcarmel/jetbrains-debugger-mcp-plugin",
+    "homepage": null,
+    "stars": 91,
+    "forks": 20,
+    "topics": [],
+    "language": "Kotlin",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "claude mcp add --transport http intellij-debugger http://127.0.0.1:29190/debugger-mcp/streamable-http --scope user",
+    "lastCommit": "2026-06-10T20:27:27Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:59.954Z",
     "featured": false,
     "archived": false
   },
@@ -120707,6 +119595,40 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:18:43.823Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "lpigeon/unitree-go2-mcp-server",
+    "name": "unitree-go2-mcp-server",
+    "description": "The Unitree Go2 MCP Server is a server built on the MCP that enables users to control the Unitree Go2 robot using natural language commands interpreted by a LLM.",
+    "descriptionZh": "基于 MCP 构建的服务器，支持用户通过大模型理解的自然语言指令控制 Unitree Go2 机器人。",
+    "url": "https://github.com/lpigeon/unitree-go2-mcp-server",
+    "homepage": "https://github.com/lpigeon/unitree-go2-mcp-server",
+    "stars": 85,
+    "forks": 12,
+    "topics": [
+      "go2",
+      "go2-mcp-server",
+      "mcp",
+      "mcp-server",
+      "modelcontextprotocol",
+      "ros2",
+      "unitree",
+      "unitree-go2",
+      "unitree-go2-mcp-server"
+    ],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install uv",
+    "lastCommit": "2026-06-10T07:34:11Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:16:11.019Z",
     "featured": false,
     "archived": false
   },
@@ -121840,6 +120762,37 @@
     "archived": false
   },
   {
+    "id": "oschina/mcp-gitee",
+    "name": "mcp-gitee",
+    "description": "mcp-gitee is a Model Context Protocol (MCP) server implementation for Gitee. It provides a set of tools that interact with Gitee's API, allowing AI assistants to manage repository, issues, pull requests, etc.",
+    "descriptionZh": "mcp-gitee 是基于 Gitee API 的 MCP 服务器实现，提供仓库、Issue、Pull Request 等管理工具，让 AI 助手能够操作 Gitee 平台。",
+    "url": "https://github.com/oschina/mcp-gitee",
+    "homepage": null,
+    "stars": 62,
+    "forks": 16,
+    "topics": [
+      "gitee",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "Go",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "opencode",
+      "cline",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "git clone https://gitee.com/oschina/mcp-gitee.git",
+    "lastCommit": "2026-06-11T07:07:52Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:43.817Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "rember/rember-mcp",
     "name": "rember-mcp",
     "description": "A Model Context Protocol (MCP) server for Rember.",
@@ -122495,6 +121448,39 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:31.975Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "bh-rat/context-awesome",
+    "name": "context-awesome",
+    "description": "awesome-lists now available as CLI & MCP server for your agent.",
+    "descriptionZh": "awesome-lists 现已提供 CLI 和 MCP 服务器，供智能体使用。",
+    "url": "https://github.com/bh-rat/context-awesome",
+    "homepage": "https://www.context-awesome.com",
+    "stars": 57,
+    "forks": 10,
+    "topics": [
+      "agents",
+      "awesome",
+      "awesome-list",
+      "llm",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g context-awesome",
+    "lastCommit": "2026-06-10T06:29:13Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:18:05.020Z",
     "featured": false,
     "archived": false
   },
@@ -138450,6 +137436,38 @@
     "archived": false
   },
   {
+    "id": "educlopez/ccvitals",
+    "name": "ccvitals",
+    "description": "The prettiest statusline for Claude Code — pure bash, never blocks your prompt. Usage quota, context window, git status & more.",
+    "descriptionZh": "Claude Code 最美状态栏——纯 Bash 实现，不阻塞提示。显示使用配额、上下文窗口、Git 状态等。",
+    "url": "https://github.com/educlopez/ccvitals",
+    "homepage": null,
+    "stars": 8,
+    "forks": 0,
+    "topics": [
+      "anthropic",
+      "bash",
+      "claude",
+      "claude-code",
+      "cli",
+      "statusline",
+      "terminal"
+    ],
+    "language": "Shell",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "brew install educlopez/tap/ccvitals",
+    "lastCommit": "2026-06-10T18:35:35Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-07-03T02:26:11.046Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "continuum-ai-corp/orcarouter-mcp-server",
     "name": "orcarouter-mcp-server",
     "description": "Official MCP server for OrcaRouter — the LLM gateway with auto-routing and fallback chains. Browse models and chat from Claude Desktop, Cursor, Windsurf, or any MCP client.",
@@ -142770,6 +141788,225 @@
     "archived": false
   },
   {
+    "id": "jaspertvdm/mcp-server-gemini-bridge",
+    "name": "mcp-server-gemini-bridge",
+    "description": "MCP Server - Bridge to Google Gemini API. Part of HumoticaOS/SymbAIon ecosystem.",
+    "descriptionZh": "MCP 服务器，连接 Google Gemini API，属于 HumoticaOS/SymbAIon 生态系统的一部分。",
+    "url": "https://github.com/jaspertvdm/mcp-server-gemini-bridge",
+    "homepage": null,
+    "stars": 4,
+    "forks": 2,
+    "topics": [],
+    "language": "Dockerfile",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install mcp-server-gemini-bridge",
+    "lastCommit": "2026-06-10T06:04:24Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-29T14:28:29.989Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "jaspertvdm/mcp-server-ollama-bridge",
+    "name": "mcp-server-ollama-bridge",
+    "description": "MCP Server - Bridge to local Ollama LLM. Part of HumoticaOS/SymbAIon ecosystem.",
+    "descriptionZh": "MCP 服务器，连接本地 Ollama 大模型，属于 HumoticaOS/SymbAIon 生态系统。",
+    "url": "https://github.com/jaspertvdm/mcp-server-ollama-bridge",
+    "homepage": null,
+    "stars": 4,
+    "forks": 2,
+    "topics": [],
+    "language": "Dockerfile",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install mcp-server-ollama-bridge",
+    "lastCommit": "2026-06-10T06:03:25Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-29T14:28:31.004Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "etbars/vibetrader-mcp",
+    "name": "vibetrader-mcp",
+    "description": "Official VibeTrader MCP server enabling AI agents to manage trading bots, portfolios, strategies, and market analysis via natural language.",
+    "descriptionZh": "VibeTrader 官方 MCP 服务器，让 AI 智能体通过自然语言管理交易机器人、投资组合、策略及市场分析。",
+    "url": "https://github.com/etbars/vibetrader-mcp",
+    "homepage": null,
+    "stars": 4,
+    "forks": 3,
+    "topics": [],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "pip install -r requirements.txt",
+    "lastCommit": "2026-06-10T21:58:05Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:13.746Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "indigoprotocol/indigo-mcp",
+    "name": "indigo-mcp",
+    "description": "MCP for connecting LLMs to Indigo Protocol data ",
+    "descriptionZh": "连接LLM与Indigo Protocol数据的MCP接口。",
+    "url": "https://github.com/IndigoProtocol/indigo-mcp",
+    "homepage": null,
+    "stars": 4,
+    "forks": 1,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g @indigoprotocol/indigo-mcp",
+    "lastCommit": "2026-06-10T17:35:06Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:19.965Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 代理设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 4,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-07-03T02:26:51.118Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 4,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-07-02T02:51:28.075Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 4,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-07-01T02:58:57.066Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，开源替代 Vercel x402-mcp。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 4,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:06.303Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "benswel/qr-for-agent-api",
     "name": "qr-for-agent-api",
     "description": "QR-as-a-Service API for AI agents — 34 MCP tools, 11 QR types, dynamic links, scan analytics, webhooks, custom domains. REST API + MCP server.",
@@ -144274,6 +143511,516 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:29.620Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管x402 MCP支付层，专为AI智能体设计，是Vercel x402-mcp的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-22T02:11:23.641Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-21T02:12:13.299Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 代理设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-20T02:33:39.046Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-19T02:12:35.060Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 代理设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-18T01:59:59.073Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-17T02:15:03.936Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 代理设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-16T02:08:40.051Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管式 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-15T02:00:40.619Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-14T02:03:57.897Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，为 AI 代理提供开源替代方案，对标 Vercel x402-mcp。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-13T02:18:34.439Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-12T02:16:40.259Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-11T02:13:53.206Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 代理设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-10T02:25:47.242Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-09T02:25:01.527Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-08T02:14:14.314Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-07T02:38:22.530Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 5,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-06T02:42:28.800Z",
     "featured": false,
     "archived": false
   },
@@ -146294,6 +146041,90 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:18:46.255Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "jaspertvdm/mcp-server-openai-bridge",
+    "name": "mcp-server-openai-bridge",
+    "description": "MCP Server - Bridge to OpenAI API. Part of HumoticaOS/SymbAIon ecosystem.",
+    "descriptionZh": "MCP Server - 连接 OpenAI API 的桥梁，属于 HumoticaOS/SymbAIon 生态系统的一部分。",
+    "url": "https://github.com/jaspertvdm/mcp-server-openai-bridge",
+    "homepage": null,
+    "stars": 2,
+    "forks": 2,
+    "topics": [],
+    "language": "Dockerfile",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install mcp-server-openai-bridge",
+    "lastCommit": "2026-06-10T06:02:01Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-29T14:28:32.027Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 代理设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 4,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-05T02:40:17.160Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "up2itnow0822/agentpay-mcp",
+    "name": "agentpay-mcp",
+    "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
+    "descriptionZh": "非托管 x402 MCP 支付层，专为 AI 智能体设计，是 Vercel x402-mcp 的开源替代方案。",
+    "url": "https://github.com/up2itnow0822/agentpay-mcp",
+    "homepage": "https://www.npmjs.com/package/agentpay-mcp",
+    "stars": 4,
+    "forks": 3,
+    "topics": [
+      "agentpay",
+      "ai-agents",
+      "mcp",
+      "payments",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g agentpay-mcp",
+    "lastCommit": "2026-06-10T11:11:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-04T02:23:26.571Z",
     "featured": false,
     "archived": false
   },
@@ -150584,6 +150415,140 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:15:25.344Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "aidatanordic/alexandria-mcp",
+    "name": "Alexandria-mcp",
+    "description": "Semantic search over 4.6 million text chunks from 20,000 classical philosophy and humanities works. Built for AI agents using FastMCP.",
+    "descriptionZh": "基于FastMCP构建的AI代理语义搜索工具，覆盖2万部古典哲学与人文著作中的460万文本片段。",
+    "url": "https://github.com/AIDataNordic/Alexandria-mcp",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install -r requirements.txt",
+    "lastCommit": "2026-06-10T11:09:21Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:14:08.165Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "lyrenth/lyrenth-mcp",
+    "name": "lyrenth-mcp",
+    "description": "lyrenth-mcp",
+    "descriptionZh": "lyrenth-mcp：一个基于模型上下文协议（MCP）的通用工具集，支持文件系统、Git、Shell、浏览器、数据库等操作，可扩展集成多种服务。",
+    "url": "https://github.com/lyrenth/lyrenth-mcp",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "JavaScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install",
+    "lastCommit": "2026-06-10T22:00:39Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:14:27.042Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "eliasfire617/crypto-market-data-mcp",
+    "name": "crypto-market-data-mcp",
+    "description": "Read-only crypto market data MCP server (price, funding rates, open interest, long/short, order book, candles) across major exchanges via CCXT.",
+    "descriptionZh": "只读加密货币市场数据 MCP 服务器，通过 CCXT 获取主要交易所的价格、资金费率、持仓量、多空比、订单簿和K线数据。",
+    "url": "https://github.com/eliasfire617/crypto-market-data-mcp",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "ai-agents",
+      "ccxt",
+      "crypto",
+      "funding-rate",
+      "market-data",
+      "mcp",
+      "model-context-protocol",
+      "trading"
+    ],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "cline",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "npx -y mcpize connect @eliasfire617/crypto-market-data --client claude",
+    "lastCommit": "2026-06-10T17:03:36Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:16:58.879Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "douglasborthwick-crypto/mcp-server-insumer",
+    "name": "mcp-server-insumer",
+    "description": "MCP server for InsumerAPI — condition-based access infrastructure. 27 tools: attestation, wallet trust profiles, compliance, commerce. ECDSA-signed booleans across 37 chains. Never exposes balances.",
+    "descriptionZh": "MCP 服务器对接 InsumerAPI，提供基于条件的访问基础设施。包含 27 个工具：认证、钱包信任画像、合规、交易。支持 37 条链的 ECDSA 签名布尔值，永不暴露余额。",
+    "url": "https://github.com/douglasborthwick-crypto/mcp-server-insumer",
+    "homepage": null,
+    "stars": 1,
+    "forks": 1,
+    "topics": [],
+    "language": "JavaScript",
+    "category": "ai-ml",
+    "platforms": [
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "npm install insumer-verify",
+    "lastCommit": "2026-06-10T22:00:45Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:17:12.451Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "helm-protocol/openttt-mcp",
+    "name": "openttt-mcp",
+    "description": "OpenTTT MCP Server — Proof-of-Time temporal attestation for AI agents",
+    "descriptionZh": "OpenTTT MCP 服务器 — 为 AI 智能体提供时间证明的时间戳认证。",
+    "url": "https://github.com/Helm-Protocol/openttt-mcp",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "claude mcp add ttt -- npx -y @helm-protocol/ttt-mcp@0.3.0",
+    "lastCommit": "2026-06-10T15:35:04Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:17:17.754Z",
     "featured": false,
     "archived": false
   },
@@ -161051,6 +161016,41 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:18:00.279Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "dissimilis/dirforge",
+    "name": "DirForge",
+    "description": "Simple, yet useful read-only directory browsing web app",
+    "descriptionZh": "简洁实用的只读目录浏览网页应用",
+    "url": "https://github.com/Dissimilis/DirForge",
+    "homepage": "https://dirforge.zenforge.eu/",
+    "stars": 4,
+    "forks": 0,
+    "topics": [
+      "docker",
+      "file-browser",
+      "file-sharing",
+      "homelab",
+      "mcp",
+      "mcp-server",
+      "nas",
+      "s3",
+      "self-hosted",
+      "webdav"
+    ],
+    "language": "C#",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-10T11:23:13Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:16:54.434Z",
     "featured": false,
     "archived": false
   },
