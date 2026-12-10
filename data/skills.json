@@ -16992,60 +16992,6 @@
     "archived": false
   },
   {
-    "id": "codegraphcontext/codegraphcontext",
-    "name": "CodeGraphContext",
-    "description": "An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.",
-    "descriptionZh": "MCP 服务器 + CLI 工具，将本地代码索引到图数据库中，为 AI 助手提供上下文支持。",
-    "url": "https://github.com/CodeGraphContext/CodeGraphContext",
-    "homepage": "https://cgc.codes",
-    "stars": 3843,
-    "forks": 762,
-    "topics": [
-      "hacktoberfest2025",
-      "social-winter-of-code"
-    ],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install codegraphcontext",
-    "lastCommit": "2026-06-12T13:35:39Z",
-    "commits30d": 211,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:14:54.554Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "codegraphcontext/codegraphcontext",
-    "name": "CodeGraphContext",
-    "description": "An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.",
-    "descriptionZh": "MCP 服务器 + CLI 工具，将本地代码索引到图数据库中，为 AI 助手提供上下文。",
-    "url": "https://github.com/CodeGraphContext/CodeGraphContext",
-    "homepage": "https://cgc.codes",
-    "stars": 3844,
-    "forks": 763,
-    "topics": [
-      "hacktoberfest2025",
-      "social-winter-of-code"
-    ],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install codegraphcontext",
-    "lastCommit": "2026-06-12T13:35:39Z",
-    "commits30d": 210,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-07-01T02:58:43.803Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "callstack/agent-device",
     "name": "agent-device",
     "description": "CLI to control iOS and Android devices for AI agents",
@@ -17326,33 +17272,6 @@
     "archived": false
   },
   {
-    "id": "codegraphcontext/codegraphcontext",
-    "name": "CodeGraphContext",
-    "description": "An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.",
-    "descriptionZh": "MCP服务器与CLI工具，将本地代码索引到图数据库中，为AI助手提供上下文支持。",
-    "url": "https://github.com/CodeGraphContext/CodeGraphContext",
-    "homepage": "https://cgc.codes",
-    "stars": 3852,
-    "forks": 763,
-    "topics": [
-      "hacktoberfest2025",
-      "social-winter-of-code"
-    ],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install codegraphcontext",
-    "lastCommit": "2026-06-12T13:35:39Z",
-    "commits30d": 194,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-07-02T02:50:59.526Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "callstack/agent-device",
     "name": "agent-device",
     "description": "CLI to control iOS and Android devices for AI agents",
@@ -17507,6 +17426,33 @@
     "archived": false
   },
   {
+    "id": "codegraphcontext/codegraphcontext",
+    "name": "CodeGraphContext",
+    "description": "An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.",
+    "descriptionZh": "MCP 服务器 + CLI 工具，将本地代码索引到图数据库中，为 AI 助手提供上下文支持。",
+    "url": "https://github.com/CodeGraphContext/CodeGraphContext",
+    "homepage": "https://cgc.codes",
+    "stars": 3843,
+    "forks": 762,
+    "topics": [
+      "hacktoberfest2025",
+      "social-winter-of-code"
+    ],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install codegraphcontext",
+    "lastCommit": "2026-06-12T13:35:39Z",
+    "commits30d": 211,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:14:54.554Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "callstack/agent-device",
     "name": "agent-device",
     "description": "CLI to control iOS and Android devices for AI agents",
@@ -17552,11 +17498,11 @@
     "id": "codegraphcontext/codegraphcontext",
     "name": "CodeGraphContext",
     "description": "An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.",
-    "descriptionZh": "MCP 服务器与 CLI 工具，将本地代码索引为图数据库，为 AI 助手提供上下文。",
+    "descriptionZh": "MCP 服务器 + CLI 工具，将本地代码索引到图数据库中，为 AI 助手提供上下文。",
     "url": "https://github.com/CodeGraphContext/CodeGraphContext",
     "homepage": "https://cgc.codes",
-    "stars": 3861,
-    "forks": 762,
+    "stars": 3844,
+    "forks": 763,
     "topics": [
       "hacktoberfest2025",
       "social-winter-of-code"
@@ -17569,36 +17515,9 @@
     "useCases": [],
     "installCmd": "pip install codegraphcontext",
     "lastCommit": "2026-06-12T13:35:39Z",
-    "commits30d": 160,
+    "commits30d": 210,
     "starGrowth30d": 1,
-    "firstSeen": "2026-07-03T02:26:28.809Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "codegraphcontext/codegraphcontext",
-    "name": "CodeGraphContext",
-    "description": "An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.",
-    "descriptionZh": "MCP 服务器与 CLI 工具，将本地代码索引为图数据库，为 AI 助手提供上下文。",
-    "url": "https://github.com/CodeGraphContext/CodeGraphContext",
-    "homepage": "https://cgc.codes",
-    "stars": 3868,
-    "forks": 760,
-    "topics": [
-      "hacktoberfest2025",
-      "social-winter-of-code"
-    ],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install codegraphcontext",
-    "lastCommit": "2026-06-12T13:35:39Z",
-    "commits30d": 157,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-04T02:23:09.766Z",
+    "firstSeen": "2026-07-01T02:58:43.803Z",
     "featured": false,
     "archived": false
   },
@@ -17681,6 +17600,33 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-23T02:19:28.444Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "codegraphcontext/codegraphcontext",
+    "name": "CodeGraphContext",
+    "description": "An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.",
+    "descriptionZh": "MCP服务器与CLI工具，将本地代码索引到图数据库中，为AI助手提供上下文支持。",
+    "url": "https://github.com/CodeGraphContext/CodeGraphContext",
+    "homepage": "https://cgc.codes",
+    "stars": 3852,
+    "forks": 763,
+    "topics": [
+      "hacktoberfest2025",
+      "social-winter-of-code"
+    ],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install codegraphcontext",
+    "lastCommit": "2026-06-12T13:35:39Z",
+    "commits30d": 194,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-07-02T02:50:59.526Z",
     "featured": false,
     "archived": false
   },
@@ -17949,6 +17895,33 @@
     "archived": false
   },
   {
+    "id": "codegraphcontext/codegraphcontext",
+    "name": "CodeGraphContext",
+    "description": "An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.",
+    "descriptionZh": "MCP 服务器与 CLI 工具，将本地代码索引为图数据库，为 AI 助手提供上下文。",
+    "url": "https://github.com/CodeGraphContext/CodeGraphContext",
+    "homepage": "https://cgc.codes",
+    "stars": 3861,
+    "forks": 762,
+    "topics": [
+      "hacktoberfest2025",
+      "social-winter-of-code"
+    ],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install codegraphcontext",
+    "lastCommit": "2026-06-12T13:35:39Z",
+    "commits30d": 160,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-07-03T02:26:28.809Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "callstack/agent-device",
     "name": "agent-device",
     "description": "CLI to control iOS and Android devices for AI agents",
@@ -17987,6 +17960,33 @@
     "commits30d": 282,
     "starGrowth30d": 1,
     "firstSeen": "2026-07-03T02:26:37.240Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "codegraphcontext/codegraphcontext",
+    "name": "CodeGraphContext",
+    "description": "An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.",
+    "descriptionZh": "MCP 服务器与 CLI 工具，将本地代码索引为图数据库，为 AI 助手提供上下文。",
+    "url": "https://github.com/CodeGraphContext/CodeGraphContext",
+    "homepage": "https://cgc.codes",
+    "stars": 3868,
+    "forks": 760,
+    "topics": [
+      "hacktoberfest2025",
+      "social-winter-of-code"
+    ],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install codegraphcontext",
+    "lastCommit": "2026-06-12T13:35:39Z",
+    "commits30d": 157,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-04T02:23:09.766Z",
     "featured": false,
     "archived": false
   },
@@ -18822,32 +18822,6 @@
     "archived": false
   },
   {
-    "id": "dagger/container-use",
-    "name": "container-use",
-    "description": "Development environments for coding agents. Enable multiple agents to work safely and independently with your preferred stack.",
-    "descriptionZh": "为编码代理提供开发环境，支持多个代理安全独立地使用你偏好的技术栈。",
-    "url": "https://github.com/dagger/container-use",
-    "homepage": "https://container-use.com",
-    "stars": 3922,
-    "forks": 201,
-    "topics": [],
-    "language": "Go",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "brew install dagger/tap/container-use",
-    "lastCommit": "2026-06-12T21:35:51Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:14:44.782Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "mckinsey/vizro",
     "name": "vizro",
     "description": "Vizro is a low-code toolkit for building high-quality data visualization apps.",
@@ -18911,6 +18885,32 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:15:59.978Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "dagger/container-use",
+    "name": "container-use",
+    "description": "Development environments for coding agents. Enable multiple agents to work safely and independently with your preferred stack.",
+    "descriptionZh": "为编码代理提供开发环境，支持多个代理安全独立地使用你偏好的技术栈。",
+    "url": "https://github.com/dagger/container-use",
+    "homepage": "https://container-use.com",
+    "stars": 3922,
+    "forks": 201,
+    "topics": [],
+    "language": "Go",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "brew install dagger/tap/container-use",
+    "lastCommit": "2026-06-12T21:35:51Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:14:44.782Z",
     "featured": false,
     "archived": false
   },
@@ -74770,30 +74770,6 @@
     "archived": false
   },
   {
-    "id": "christianhinge/dicom-mcp",
-    "name": "dicom-mcp",
-    "description": "Model Context Protocol (MCP) for interacting with dicom servers (PACS etc.)",
-    "descriptionZh": "基于Model Context Protocol的DICOM服务器（PACS等）交互接口。",
-    "url": "https://github.com/ChristianHinge/dicom-mcp",
-    "homepage": null,
-    "stars": 99,
-    "forks": 30,
-    "topics": [],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "uv pip install -e \".[dev]\"",
-    "lastCommit": "2026-06-12T14:22:29Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:19.139Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "laszlopere/mcp-gnu-units",
     "name": "mcp-gnu-units",
     "description": "Unit converter for AI agents, powered by the GNU units database — convert 3000+ units of measurement, evaluate compound unit expressions, reduce to SI base units, dimensional analysis. Offline, deterministic.",
@@ -91827,32 +91803,6 @@
     "archived": false
   },
   {
-    "id": "singlestore-labs/mcp-server-singlestore",
-    "name": "mcp-server-singlestore",
-    "description": "MCP server for interacting with SingleStore Management API and services",
-    "descriptionZh": "为 SingleStore 管理 API 和服务提供交互的 MCP 服务器。",
-    "url": "https://github.com/singlestore-labs/mcp-server-singlestore",
-    "homepage": "https://pypi.org/project/singlestore-mcp-server/",
-    "stars": 32,
-    "forks": 17,
-    "topics": [],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "uvx singlestore-mcp-server init --client=claude-desktop",
-    "lastCommit": "2026-06-12T11:31:31Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:56.738Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "acedatacloud/seedreammcp",
     "name": "SeedreamMCP",
     "description": "MCP server for ByteDance Seedream image generation and editing via Ace Data Cloud.",
@@ -95498,43 +95448,6 @@
     "commits30d": 3,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-28T02:07:40.753Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "ngmeyer/librarian-mcp",
-    "name": "librarian-mcp",
-    "description": "The Karpathy LLM Wiki pattern, productionized. MCP server that gives Claude a librarian for your Obsidian vault — graph traversal, auto-wikilinks, trigram search.",
-    "descriptionZh": "Karpathy LLM Wiki模式的生产化实现。MCP服务器为Claude提供Obsidian库的图书管理员功能——支持图遍历、自动维基链接和三元组搜索。",
-    "url": "https://github.com/ngmeyer/librarian-mcp",
-    "homepage": null,
-    "stars": 21,
-    "forks": 2,
-    "topics": [
-      "claude",
-      "claude-code",
-      "karpathy",
-      "knowledge-graph",
-      "knowledge-management",
-      "llm-wiki",
-      "markdown",
-      "mcp",
-      "mcp-server",
-      "obsidian",
-      "rust",
-      "wiki"
-    ],
-    "language": "Rust",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "brew install ngmeyer/tap/librarian-mcp",
-    "lastCommit": "2026-06-13T11:17:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-07-03T02:26:00.168Z",
     "featured": false,
     "archived": false
   },
@@ -105141,38 +105054,6 @@
     "archived": false
   },
   {
-    "id": "zackpeters93/ugs-mcp",
-    "name": "ugs-mcp",
-    "description": "MCP server for controlling CNC machines via Universal GCode Sender",
-    "descriptionZh": "基于通用G代码发送器的CNC机床控制MCP服务器。",
-    "url": "https://github.com/zackpeters93/ugs-mcp",
-    "homepage": null,
-    "stars": 3,
-    "forks": 1,
-    "topics": [
-      "claude",
-      "cnc",
-      "gcode",
-      "grbl",
-      "mcp",
-      "cncmilling",
-      "universal-gcode-sender"
-    ],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install ugs-mcp",
-    "lastCommit": "2026-06-12T17:36:29Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:16:49.298Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "regan-milne/obsideo-mcp",
     "name": "obsideo-mcp",
     "description": "MCP server for Obsideo: encrypted S3-compatible storage with cryptographic possession proofs. 12 GB free, self-serve signup, runs on your machine.",
@@ -105770,41 +105651,6 @@
     "archived": false
   },
   {
-    "id": "helbertparanhos/easypanel-mcp-server",
-    "name": "easypanel-mcp-server",
-    "description": "MCP Server for Easypanel — control deployments, services, logs and databases from Claude Code, Cursor and Claude Desktop",
-    "descriptionZh": "MCP Server for Easypanel，支持在 Claude Code、Cursor 和 Claude Desktop 中管理部署、服务、日志和数据库。",
-    "url": "https://github.com/helbertparanhos/easypanel-mcp-server",
-    "homepage": "https://www.npmjs.com/package/easypanel-mcp-server",
-    "stars": 2,
-    "forks": 0,
-    "topics": [
-      "automation",
-      "claude",
-      "claude-code",
-      "cursor",
-      "deployment",
-      "docker",
-      "easypanel",
-      "mcp",
-      "model-context-protocol"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install && npm run build",
-    "lastCommit": "2026-06-12T22:49:03Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:14:35.097Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "trycourier/courier-mcp",
     "name": "courier-mcp",
     "description": "courier-mcp",
@@ -106169,30 +106015,6 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:14:20.026Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "lyosis/claudeforsafari",
-    "name": "claudeForSafari",
-    "description": "claudeForSafari",
-    "descriptionZh": "为 Safari 浏览器提供 Claude 聊天界面的原生扩展，支持侧边栏、快捷键、自定义指令，提升 AI 交互体验。",
-    "url": "https://github.com/Lyosis/claudeForSafari",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": "JavaScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npm install",
-    "lastCommit": "2026-06-12T19:21:17Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:14:26.836Z",
     "featured": false,
     "archived": false
   },
@@ -106932,44 +106754,6 @@
     "commits30d": 1,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-13T02:18:31.372Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "falsifylab/falsifylab-alpha-mcp",
-    "name": "falsifylab-alpha-mcp",
-    "description": "13 live finance MCP tools for AI coding agents (Cursor, Claude Code, Cline, Windsurf). SEC insider clusters, 8-K filings, ETF flows, DeFi yields, Polymarket whales, onchain smart wallets, confluence signals, earnings drift, token unlocks, Fed comm radar. Free tier no signup.",
-    "descriptionZh": "13个金融MCP工具，支持AI编程代理。涵盖SEC内幕交易、8-K文件、ETF资金流、DeFi收益、Polymarket大户、链上智能钱包、汇合信号、财报漂移、代币解锁、美联储动态。免费使用，无需注册。",
-    "url": "https://github.com/FalsifyLab/falsifylab-alpha-mcp",
-    "homepage": "https://falsifylab.com/pro",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "cursor",
-      "defi",
-      "finance-data",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "polymarket-mcp-server",
-      "sec-filings"
-    ],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "pip install falsifylab-alpha-mcp",
-    "lastCommit": "2026-06-12T14:33:51Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:17:14.022Z",
     "featured": false,
     "archived": false
   },
@@ -117532,6 +117316,30 @@
     "archived": false
   },
   {
+    "id": "christianhinge/dicom-mcp",
+    "name": "dicom-mcp",
+    "description": "Model Context Protocol (MCP) for interacting with dicom servers (PACS etc.)",
+    "descriptionZh": "基于Model Context Protocol的DICOM服务器（PACS等）交互接口。",
+    "url": "https://github.com/ChristianHinge/dicom-mcp",
+    "homepage": null,
+    "stars": 99,
+    "forks": 30,
+    "topics": [],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "uv pip install -e \".[dev]\"",
+    "lastCommit": "2026-06-12T14:22:29Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:19.139Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "needle-ai/needle-mcp",
     "name": "needle-mcp",
     "description": "Needle MCP Server for easy RAG.Long-term memory for LLMs.",
@@ -126031,6 +125839,32 @@
     "archived": false
   },
   {
+    "id": "singlestore-labs/mcp-server-singlestore",
+    "name": "mcp-server-singlestore",
+    "description": "MCP server for interacting with SingleStore Management API and services",
+    "descriptionZh": "为 SingleStore 管理 API 和服务提供交互的 MCP 服务器。",
+    "url": "https://github.com/singlestore-labs/mcp-server-singlestore",
+    "homepage": "https://pypi.org/project/singlestore-mcp-server/",
+    "stars": 32,
+    "forks": 17,
+    "topics": [],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "uvx singlestore-mcp-server init --client=claude-desktop",
+    "lastCommit": "2026-06-12T11:31:31Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:56.738Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "hypurrquant/perp-cli",
     "name": "perp-cli",
     "description": " Multi-DEX perpetual futures CLI + MCP server — Pacifica (Solana), Hyperliquid, Lighter (Ethereum). 18 MCP tools for AI-powered trading",
@@ -130024,6 +129858,43 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:26.521Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "ngmeyer/librarian-mcp",
+    "name": "librarian-mcp",
+    "description": "The Karpathy LLM Wiki pattern, productionized. MCP server that gives Claude a librarian for your Obsidian vault — graph traversal, auto-wikilinks, trigram search.",
+    "descriptionZh": "Karpathy LLM Wiki模式的生产化实现。MCP服务器为Claude提供Obsidian库的图书管理员功能——支持图遍历、自动维基链接和三元组搜索。",
+    "url": "https://github.com/ngmeyer/librarian-mcp",
+    "homepage": null,
+    "stars": 21,
+    "forks": 2,
+    "topics": [
+      "claude",
+      "claude-code",
+      "karpathy",
+      "knowledge-graph",
+      "knowledge-management",
+      "llm-wiki",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "obsidian",
+      "rust",
+      "wiki"
+    ],
+    "language": "Rust",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "brew install ngmeyer/tap/librarian-mcp",
+    "lastCommit": "2026-06-13T11:17:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-07-03T02:26:00.168Z",
     "featured": false,
     "archived": false
   },
@@ -142284,6 +142155,38 @@
     "archived": false
   },
   {
+    "id": "zackpeters93/ugs-mcp",
+    "name": "ugs-mcp",
+    "description": "MCP server for controlling CNC machines via Universal GCode Sender",
+    "descriptionZh": "基于通用G代码发送器的CNC机床控制MCP服务器。",
+    "url": "https://github.com/zackpeters93/ugs-mcp",
+    "homepage": null,
+    "stars": 3,
+    "forks": 1,
+    "topics": [
+      "claude",
+      "cnc",
+      "gcode",
+      "grbl",
+      "mcp",
+      "cncmilling",
+      "universal-gcode-sender"
+    ],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install ugs-mcp",
+    "lastCommit": "2026-06-12T17:36:29Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:16:49.298Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "up2itnow0822/agentpay-mcp",
     "name": "agentpay-mcp",
     "description": "Non-custodial x402 MCP payment layer for AI agents — the open-source alternative to Vercel x402-mcp",
@@ -148339,6 +148242,41 @@
     "archived": false
   },
   {
+    "id": "helbertparanhos/easypanel-mcp-server",
+    "name": "easypanel-mcp-server",
+    "description": "MCP Server for Easypanel — control deployments, services, logs and databases from Claude Code, Cursor and Claude Desktop",
+    "descriptionZh": "MCP Server for Easypanel，支持在 Claude Code、Cursor 和 Claude Desktop 中管理部署、服务、日志和数据库。",
+    "url": "https://github.com/helbertparanhos/easypanel-mcp-server",
+    "homepage": "https://www.npmjs.com/package/easypanel-mcp-server",
+    "stars": 2,
+    "forks": 0,
+    "topics": [
+      "automation",
+      "claude",
+      "claude-code",
+      "cursor",
+      "deployment",
+      "docker",
+      "easypanel",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install && npm run build",
+    "lastCommit": "2026-06-12T22:49:03Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:14:35.097Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "asicojp/claudecodenavi-mcp",
     "name": "claudecodenavi-mcp",
     "description": "ClaudeCodeNavi MCP Server - Claude Code knowledge platform & marketplace",
@@ -149655,6 +149593,68 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:15:25.344Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "lyosis/claudeforsafari",
+    "name": "claudeForSafari",
+    "description": "claudeForSafari",
+    "descriptionZh": "为 Safari 浏览器提供 Claude 聊天界面的原生扩展，支持侧边栏、快捷键、自定义指令，提升 AI 交互体验。",
+    "url": "https://github.com/Lyosis/claudeForSafari",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "JavaScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npm install",
+    "lastCommit": "2026-06-12T19:21:17Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:14:26.836Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "falsifylab/falsifylab-alpha-mcp",
+    "name": "falsifylab-alpha-mcp",
+    "description": "13 live finance MCP tools for AI coding agents (Cursor, Claude Code, Cline, Windsurf). SEC insider clusters, 8-K filings, ETF flows, DeFi yields, Polymarket whales, onchain smart wallets, confluence signals, earnings drift, token unlocks, Fed comm radar. Free tier no signup.",
+    "descriptionZh": "13个金融MCP工具，支持AI编程代理。涵盖SEC内幕交易、8-K文件、ETF资金流、DeFi收益、Polymarket大户、链上智能钱包、汇合信号、财报漂移、代币解锁、美联储动态。免费使用，无需注册。",
+    "url": "https://github.com/FalsifyLab/falsifylab-alpha-mcp",
+    "homepage": "https://falsifylab.com/pro",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cursor",
+      "defi",
+      "finance-data",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "polymarket-mcp-server",
+      "sec-filings"
+    ],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "pip install falsifylab-alpha-mcp",
+    "lastCommit": "2026-06-12T14:33:51Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:17:14.022Z",
     "featured": false,
     "archived": false
   },
