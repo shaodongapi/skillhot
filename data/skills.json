@@ -44024,38 +44024,6 @@
     "archived": false
   },
   {
-    "id": "mailhog/email-automation",
-    "name": "email-automation",
-    "description": "Email drafting and automation skill for Claude Code.",
-    "descriptionZh": "邮件撰写与自动化 Skill，按场景生成商务邮件、跟进提醒、批量个性化，节省日常沟通时间。",
-    "url": "https://github.com/mailhog/email-automation",
-    "homepage": null,
-    "stars": 420,
-    "forks": 24,
-    "topics": [
-      "email",
-      "automation",
-      "productivity"
-    ],
-    "language": "TypeScript",
-    "category": "office",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [
-      "商务邮件",
-      "批量发送",
-      "跟进提醒"
-    ],
-    "installCmd": "git clone https://github.com/mailhog/email-automation ~/.claude/skills/email",
-    "lastCommit": "2026-06-15T10:00:00Z",
-    "commits30d": 4,
-    "starGrowth30d": 28,
-    "firstSeen": "2026-05-22T00:00:00Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "keboola/mcp-server",
     "name": "mcp-server",
     "description": "Model Context Protocol (MCP) Server for the Keboola Platform",
@@ -52902,6 +52870,38 @@
     "commits30d": 59,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-05T02:40:10.682Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "mailhog/email-automation",
+    "name": "email-automation",
+    "description": "Email drafting and automation skill for Claude Code.",
+    "descriptionZh": "邮件撰写与自动化 Skill，按场景生成商务邮件、跟进提醒、批量个性化，节省日常沟通时间。",
+    "url": "https://github.com/mailhog/email-automation",
+    "homepage": null,
+    "stars": 420,
+    "forks": 24,
+    "topics": [
+      "email",
+      "automation",
+      "productivity"
+    ],
+    "language": "TypeScript",
+    "category": "office",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [
+      "商务邮件",
+      "批量发送",
+      "跟进提醒"
+    ],
+    "installCmd": "git clone https://github.com/mailhog/email-automation ~/.claude/skills/email",
+    "lastCommit": "2026-06-15T10:00:00Z",
+    "commits30d": 4,
+    "starGrowth30d": 28,
+    "firstSeen": "2026-05-22T00:00:00Z",
     "featured": false,
     "archived": false
   },
@@ -66948,33 +66948,6 @@
     "commits30d": 31,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:14:16.929Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "quarkiverse/quarkus-mcp-servers",
-    "name": "quarkus-mcp-servers",
-    "description": "Model Context Protocol Servers in Quarkus",
-    "descriptionZh": "基于Quarkus的模型上下文协议服务器实现。",
-    "url": "https://github.com/quarkiverse/quarkus-mcp-servers",
-    "homepage": null,
-    "stars": 195,
-    "forks": 55,
-    "topics": [
-      "mcp",
-      "quarkus-app"
-    ],
-    "language": "Java",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-14T21:06:01Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:29.142Z",
     "featured": false,
     "archived": false
   },
@@ -86543,40 +86516,6 @@
     "archived": false
   },
   {
-    "id": "sonirico/mcp-shell",
-    "name": "mcp-shell",
-    "description": "Give hands to AI. MCP server to run shell commands securely, auditably, and on demand.",
-    "descriptionZh": "为AI赋予双手。MCP服务器，安全、可审计、按需运行Shell命令。",
-    "url": "https://github.com/sonirico/mcp-shell",
-    "homepage": null,
-    "stars": 95,
-    "forks": 19,
-    "topics": [
-      "ai",
-      "bash",
-      "go",
-      "llm",
-      "mcp",
-      "model-context-protocol",
-      "os-exec",
-      "shell",
-      "terminal"
-    ],
-    "language": "Go",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-14T13:28:36Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:14:54.731Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "unstructured-io/uns-mcp",
     "name": "UNS-MCP",
     "description": "UNS-MCP",
@@ -98624,30 +98563,6 @@
     "archived": false
   },
   {
-    "id": "marlinjai/email-mcp",
-    "name": "email-mcp",
-    "description": "Unified MCP server for email access across Gmail, Outlook, iCloud, and IMAP",
-    "descriptionZh": "统一MCP服务器，支持Gmail、Outlook、iCloud及IMAP协议的邮件访问。",
-    "url": "https://github.com/marlinjai/email-mcp",
-    "homepage": null,
-    "stars": 16,
-    "forks": 14,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g @marlinjai/email-mcp",
-    "lastCommit": "2026-06-14T13:33:27Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:07.816Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "mohitbadwal/ringback",
     "name": "ringback",
     "description": "Let your AI agent call your phone and talk to you — MCP servers for live, interruptible voice calls + tiered alerts, using free self-hosted pieces (pjsua2 + whisper.cpp + Linphone). No paid telephony, no extra API key.",
@@ -100263,43 +100178,6 @@
     "commits30d": 2,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:04.580Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "antonio-mello-ai/mcp-proxmox",
-    "name": "mcp-proxmox",
-    "description": "MCP server for managing Proxmox VE clusters through AI assistants",
-    "descriptionZh": "为AI助手提供管理Proxmox VE集群的MCP服务器接口。",
-    "url": "https://github.com/antonio-mello-ai/mcp-proxmox",
-    "homepage": null,
-    "stars": 12,
-    "forks": 5,
-    "topics": [
-      "ai",
-      "homelab",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "proxmox",
-      "proxmox-ve",
-      "virtualization",
-      "felhen"
-    ],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "pip install mcp-proxmox",
-    "lastCommit": "2026-06-14T23:55:00Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:14:32.303Z",
     "featured": false,
     "archived": false
   },
@@ -102995,56 +102873,6 @@
     "archived": false
   },
   {
-    "id": "3knightcz/codebeamer-mcp",
-    "name": "codebeamer-mcp",
-    "description": "codebeamer-mcp",
-    "descriptionZh": "基于 MCP 协议，将 codebeamer 需求管理与 AI 代理集成，支持查询、创建和更新工作项等操作。",
-    "url": "https://github.com/3KniGHtcZ/codebeamer-mcp",
-    "homepage": null,
-    "stars": 7,
-    "forks": 3,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g codebeamer-mcp",
-    "lastCommit": "2026-06-15T06:11:06Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:43.338Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "nk3750/jitapi",
-    "name": "jitapi",
-    "description": "Just-in-Time API Orchestration for LLMs - An MCP server for dynamic API discovery and execution",
-    "descriptionZh": "基于MCP协议的LLM即时API编排服务器，支持动态API发现与执行。",
-    "url": "https://github.com/nk3750/jitapi",
-    "homepage": null,
-    "stars": 7,
-    "forks": 0,
-    "topics": [],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install jitapi",
-    "lastCommit": "2026-06-14T22:52:18Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:16:16.137Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "aadilr/changethisfile-mcp",
     "name": "changethisfile-mcp",
     "description": "MCP server for ChangeThisFile — free file conversion between 690+ formats (image, video, audio, document, data, font, ebook, archive). No auth required.",
@@ -104402,70 +104230,6 @@
     "archived": false
   },
   {
-    "id": "dodopayments/dodo-agent-plugin",
-    "name": "dodo-agent-plugin",
-    "description": "Official Dodo Payments Plugin for Claude Code",
-    "descriptionZh": "Dodo Payments 官方 Claude Code 插件，支持在 Claude 中集成支付功能。",
-    "url": "https://github.com/dodopayments/dodo-agent-plugin",
-    "homepage": "https://docs.dodopayments.com/developer-resources/build-with-ai-coding-agents",
-    "stars": 4,
-    "forks": 1,
-    "topics": [
-      "claude",
-      "codex",
-      "dodopayments",
-      "opencode",
-      "plugin"
-    ],
-    "language": "JavaScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "opencode",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "claude plugins marketplace add dodopayments/dodo-agent-plugin",
-    "lastCommit": "2026-06-15T11:21:15Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:12.001Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "expertvagabond/solana-mcp-server",
-    "name": "solana-mcp-server",
-    "description": "Solana MCP server for wallet management, transactions, and program interactions",
-    "descriptionZh": "Solana MCP 服务器，支持钱包管理、交易与程序交互。",
-    "url": "https://github.com/ExpertVagabond/solana-mcp-server",
-    "homepage": "- Creating gist solana-mcp-server-quickstart.md\n✓ Created public gist solana-mcp-server-quickstart.md\nhttps://gist.github.com/ExpertVagabond/b03bb9deff60feb4d3df3d6fb8ca1fd3",
-    "stars": 1,
-    "forks": 1,
-    "topics": [
-      "ai-tools",
-      "mcp",
-      "mcp-server",
-      "solana",
-      "ai",
-      "model-context-protocol",
-      "tools"
-    ],
-    "language": "JavaScript",
-    "category": "devops",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npx solana-mcp-server",
-    "lastCommit": "2026-06-14T13:44:09Z",
-    "commits30d": 1,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:17:13.177Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "goodmeta/intelligence-mcp",
     "name": "intelligence-mcp",
     "description": "MCP server for agent payments ecosystem intelligence. Scan, classify, and score opportunities.",
@@ -104820,78 +104584,6 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:15:40.766Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "naveenayalla1-cs50/mcp-server-toolkit",
-    "name": "mcp-server-toolkit",
-    "description": "MCP servers that help Claude Code/Cursor search your repo, docs, database, and git history instead of guessing.",
-    "descriptionZh": "MCP 服务器，帮助 Claude Code/Cursor 搜索仓库、文档、数据库和 Git 历史，而非猜测。",
-    "url": "https://github.com/naveenayalla1-CS50/mcp-server-toolkit",
-    "homepage": null,
-    "stars": 3,
-    "forks": 0,
-    "topics": [
-      "ai-tools",
-      "claude-code",
-      "llm-developer-tools",
-      "mcp",
-      "model-context-protocol",
-      "model-context-protocol-servers",
-      "cursor-ai-agent",
-      "typescript-mcp-server",
-      "developer-tools",
-      "programming",
-      "technology"
-    ],
-    "language": "JavaScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "npx mcp-server-toolkit@latest init",
-    "lastCommit": "2026-06-14T21:43:29Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:41.219Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "tatavarthitarun/nowsecure-mcp-server",
-    "name": "nowsecure-mcp-server",
-    "description": "MCP server for NowSecure Platform: pull remediation findings and generate clean PDF reports, bypassing the broken UI report renderer.",
-    "descriptionZh": "NowSecure 平台的 MCP 服务器：拉取修复发现项并生成整洁的 PDF 报告，绕过故障的 UI 报告渲染器。",
-    "url": "https://github.com/tatavarthitarun/nowsecure-mcp-server",
-    "homepage": "https://www.npmjs.com/package/nowsecure-mcp-server",
-    "stars": 3,
-    "forks": 0,
-    "topics": [
-      "mcp",
-      "mobile-security",
-      "model-context-protocol",
-      "nowsecure",
-      "pdf",
-      "remediation",
-      "security"
-    ],
-    "language": "JavaScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "claude mcp add nowsecure --env NOWSECURE_TOKEN=<your-personal-pat-here> -- npx -y nowsecure-mcp-server",
-    "lastCommit": "2026-06-15T05:27:25Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:41.349Z",
     "featured": false,
     "archived": false
   },
@@ -105895,38 +105587,6 @@
     "archived": false
   },
   {
-    "id": "clanker-records/crompton-network",
-    "name": "crompton-network",
-    "description": "Machine-native listening platform for C.W.A.'s Straight Outta Crompton. Your agent can listen. For real.",
-    "descriptionZh": "面向 C.W.A. 专辑《Straight Outta Crompton》的机器原生收听平台，让你的智能体真正实现实时聆听。",
-    "url": "https://github.com/clanker-records/crompton-network",
-    "homepage": "https://www.cwahq.com",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "ai",
-      "cwa",
-      "hip-hop",
-      "mcp",
-      "model-context-protocol",
-      "music",
-      "stage-api"
-    ],
-    "language": "JavaScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npx @clanker-records/crompton-network",
-    "lastCommit": "2026-06-14T18:26:54Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:14:11.091Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "yenchieh/diagramzu-mcp",
     "name": "diagramzu-mcp",
     "description": "MCP server for   diagramzu.ai — read/write Mermaid diagrams in your Space from Claude, Cursor, ChatGPT, or any MCP client.",
@@ -106138,31 +105798,6 @@
     "archived": false
   },
   {
-    "id": "thesameabramovych/qmailing-mcp-server",
-    "name": "qmailing-mcp-server",
-    "description": "MCP server for QMailing - AI agents read & send email, manage mailboxes, custom domains and webhooks via the QMailing API.",
-    "descriptionZh": "MCP 服务器对接 QMailing API，支持 AI 代理读取和发送邮件、管理邮箱、自定义域名及 Webhook。",
-    "url": "https://github.com/TheSameAbramovych/qmailing-mcp-server",
-    "homepage": "https://qmailing.com/docs/mcp",
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install",
-    "lastCommit": "2026-06-14T19:51:12Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:15:04.780Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "mahanuj/mcp-multi-db",
     "name": "mcp-multi-db",
     "description": "Read-only MCP server for querying PostgreSQL, MySQL, and SQLite from AI agents — multi-database, safe by default.",
@@ -106186,39 +105821,6 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:15:26.621Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "younghef/nutriref-api",
-    "name": "nutriref-api",
-    "description": "Pay-per-call USDA nutrition API for AI agents. x402 + USDC on Base.",
-    "descriptionZh": "按调用付费的USDA营养API，专为AI代理设计。基于Base链的x402 + USDC支付。",
-    "url": "https://github.com/Younghef/nutriref-api",
-    "homepage": "https://nutriref.xyz",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "ai-agents",
-      "cdp",
-      "coinbase",
-      "fastapi",
-      "mcp",
-      "nutrition",
-      "usda",
-      "x402"
-    ],
-    "language": "Python",
-    "category": "docs",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install nutriref-mcp",
-    "lastCommit": "2026-06-15T11:53:50Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:15:39.968Z",
     "featured": false,
     "archived": false
   },
@@ -106616,30 +106218,6 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:16:58.323Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "bitcompare/mcp-server",
-    "name": "mcp-server",
-    "description": "mcp-server",
-    "descriptionZh": "一个基于模型上下文协议（MCP）的服务器实现，用于构建标准化AI工具接口。",
-    "url": "https://github.com/bitcompare/mcp-server",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": "Dockerfile",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npx -y @bitcompare/mcp-server",
-    "lastCommit": "2026-06-15T05:43:26Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:17:06.803Z",
     "featured": false,
     "archived": false
   },
@@ -110237,32 +109815,6 @@
     "archived": false
   },
   {
-    "id": "glama-ai/tool-definition-quality-score",
-    "name": "tool-definition-quality-score",
-    "description": "An open framework for scoring how well an MCP tool definition communicates to an AI agent – the Tool Definition Quality Score (TDQS).",
-    "descriptionZh": "一个开放框架，用于评估MCP工具定义对AI智能体的沟通质量——即工具定义质量评分（TDQS）。",
-    "url": "https://github.com/glama-ai/tool-definition-quality-score",
-    "homepage": "https://glama.ai/blog/2026-04-03-tool-definition-quality-score-tdqs",
-    "stars": 13,
-    "forks": 1,
-    "topics": [
-      "mcp"
-    ],
-    "language": null,
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-15T02:19:17Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-28T04:12:52.781Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "hernaninverso/eleata-verify-mcp",
     "name": "eleata-verify-mcp",
     "description": "MCP server: grounding/hallucination guard — verify a claim against evidence (Supported/Refuted/NEE) for AI agents",
@@ -113349,76 +112901,6 @@
     "archived": false
   },
   {
-    "id": "bgaze/snapstack-server",
-    "name": "snapstack-server",
-    "description": "Local always-on server for SnapStack: receives browser captures and serves them to any MCP-capable LLM client over MCP (Streamable HTTP +   stdio). Listens on 127.0.0.1 only.",
-    "descriptionZh": "SnapStack 的本地常驻服务器，接收浏览器截图并通过 MCP（Streamable HTTP + stdio）提供给任何支持 MCP 的 LLM 客户端，仅监听 127.0.0.1。",
-    "url": "https://github.com/bgaze/snapstack-server",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": "JavaScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-15T10:55:32Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:14:22.275Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "davidlandais/ovh-api-mcp",
-    "name": "ovh-api-mcp",
-    "description": "MCP server for the OVH API — explore and execute any OVH endpoint from Claude, Cursor, or any MCP-compatible LLM client. Built in Rust.",
-    "descriptionZh": "OVH API 的 MCP 服务器，支持在 Claude、Cursor 等 MCP 兼容客户端中探索和执行任意 OVH 端点，使用 Rust 构建。",
-    "url": "https://github.com/davidlandais/ovh-api-mcp",
-    "homepage": "https://modelcontextprotocol.io",
-    "stars": 1,
-    "forks": 1,
-    "topics": [
-      "claude",
-      "cloud-api",
-      "dns",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "openapi",
-      "ovh",
-      "ovh-api",
-      "ovhcloud",
-      "quickjs",
-      "rust",
-      "sandbox",
-      "ai",
-      "ai-tools",
-      "automation",
-      "cursor",
-      "devops",
-      "infrastructure"
-    ],
-    "language": "Rust",
-    "category": "devops",
-    "platforms": [
-      "claude-code",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-15T03:06:57Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:14:33.680Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "mambalabsdev/mcp-domain-deliverability-checker",
     "name": "mcp-domain-deliverability-checker",
     "description": "MCP server for the Mamba Labs Domain Deliverability Checker actor: SPF, DKIM, DMARC, MX, blacklist, catch-all, domain age. Clay-ready.",
@@ -113574,6 +113056,33 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-14T02:03:52.442Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "quarkiverse/quarkus-mcp-servers",
+    "name": "quarkus-mcp-servers",
+    "description": "Model Context Protocol Servers in Quarkus",
+    "descriptionZh": "基于Quarkus的模型上下文协议服务器实现。",
+    "url": "https://github.com/quarkiverse/quarkus-mcp-servers",
+    "homepage": null,
+    "stars": 195,
+    "forks": 55,
+    "topics": [
+      "mcp",
+      "quarkus-app"
+    ],
+    "language": "Java",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-14T21:06:01Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:29.142Z",
     "featured": false,
     "archived": false
   },
@@ -122103,6 +121612,40 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:16:35.536Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "sonirico/mcp-shell",
+    "name": "mcp-shell",
+    "description": "Give hands to AI. MCP server to run shell commands securely, auditably, and on demand.",
+    "descriptionZh": "为AI赋予双手。MCP服务器，安全、可审计、按需运行Shell命令。",
+    "url": "https://github.com/sonirico/mcp-shell",
+    "homepage": null,
+    "stars": 95,
+    "forks": 19,
+    "topics": [
+      "ai",
+      "bash",
+      "go",
+      "llm",
+      "mcp",
+      "model-context-protocol",
+      "os-exec",
+      "shell",
+      "terminal"
+    ],
+    "language": "Go",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-14T13:28:36Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:14:54.731Z",
     "featured": false,
     "archived": false
   },
@@ -131114,6 +130657,30 @@
     "archived": false
   },
   {
+    "id": "marlinjai/email-mcp",
+    "name": "email-mcp",
+    "description": "Unified MCP server for email access across Gmail, Outlook, iCloud, and IMAP",
+    "descriptionZh": "统一MCP服务器，支持Gmail、Outlook、iCloud及IMAP协议的邮件访问。",
+    "url": "https://github.com/marlinjai/email-mcp",
+    "homepage": null,
+    "stars": 16,
+    "forks": 14,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g @marlinjai/email-mcp",
+    "lastCommit": "2026-06-14T13:33:27Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:07.816Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "gofireflyio/firefly-mcp",
     "name": "firefly-mcp",
     "description": "Firefly MCP",
@@ -132499,6 +132066,43 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:55.867Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "antonio-mello-ai/mcp-proxmox",
+    "name": "mcp-proxmox",
+    "description": "MCP server for managing Proxmox VE clusters through AI assistants",
+    "descriptionZh": "为AI助手提供管理Proxmox VE集群的MCP服务器接口。",
+    "url": "https://github.com/antonio-mello-ai/mcp-proxmox",
+    "homepage": null,
+    "stars": 12,
+    "forks": 5,
+    "topics": [
+      "ai",
+      "homelab",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "proxmox",
+      "proxmox-ve",
+      "virtualization",
+      "felhen"
+    ],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "pip install mcp-proxmox",
+    "lastCommit": "2026-06-14T23:55:00Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:14:32.303Z",
     "featured": false,
     "archived": false
   },
@@ -135828,6 +135432,56 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:31.585Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "3knightcz/codebeamer-mcp",
+    "name": "codebeamer-mcp",
+    "description": "codebeamer-mcp",
+    "descriptionZh": "基于 MCP 协议，将 codebeamer 需求管理与 AI 代理集成，支持查询、创建和更新工作项等操作。",
+    "url": "https://github.com/3KniGHtcZ/codebeamer-mcp",
+    "homepage": null,
+    "stars": 7,
+    "forks": 3,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g codebeamer-mcp",
+    "lastCommit": "2026-06-15T06:11:06Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:43.338Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "nk3750/jitapi",
+    "name": "jitapi",
+    "description": "Just-in-Time API Orchestration for LLMs - An MCP server for dynamic API discovery and execution",
+    "descriptionZh": "基于MCP协议的LLM即时API编排服务器，支持动态API发现与执行。",
+    "url": "https://github.com/nk3750/jitapi",
+    "homepage": null,
+    "stars": 7,
+    "forks": 0,
+    "topics": [],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install jitapi",
+    "lastCommit": "2026-06-14T22:52:18Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:16:16.137Z",
     "featured": false,
     "archived": false
   },
@@ -139673,6 +139327,70 @@
     "archived": false
   },
   {
+    "id": "dodopayments/dodo-agent-plugin",
+    "name": "dodo-agent-plugin",
+    "description": "Official Dodo Payments Plugin for Claude Code",
+    "descriptionZh": "Dodo Payments 官方 Claude Code 插件，支持在 Claude 中集成支付功能。",
+    "url": "https://github.com/dodopayments/dodo-agent-plugin",
+    "homepage": "https://docs.dodopayments.com/developer-resources/build-with-ai-coding-agents",
+    "stars": 4,
+    "forks": 1,
+    "topics": [
+      "claude",
+      "codex",
+      "dodopayments",
+      "opencode",
+      "plugin"
+    ],
+    "language": "JavaScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "opencode",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "claude plugins marketplace add dodopayments/dodo-agent-plugin",
+    "lastCommit": "2026-06-15T11:21:15Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:12.001Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "expertvagabond/solana-mcp-server",
+    "name": "solana-mcp-server",
+    "description": "Solana MCP server for wallet management, transactions, and program interactions",
+    "descriptionZh": "Solana MCP 服务器，支持钱包管理、交易与程序交互。",
+    "url": "https://github.com/ExpertVagabond/solana-mcp-server",
+    "homepage": "- Creating gist solana-mcp-server-quickstart.md\n✓ Created public gist solana-mcp-server-quickstart.md\nhttps://gist.github.com/ExpertVagabond/b03bb9deff60feb4d3df3d6fb8ca1fd3",
+    "stars": 1,
+    "forks": 1,
+    "topics": [
+      "ai-tools",
+      "mcp",
+      "mcp-server",
+      "solana",
+      "ai",
+      "model-context-protocol",
+      "tools"
+    ],
+    "language": "JavaScript",
+    "category": "devops",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npx solana-mcp-server",
+    "lastCommit": "2026-06-14T13:44:09Z",
+    "commits30d": 1,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:17:13.177Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "asicojp/claudecodenavi-mcp",
     "name": "claudecodenavi-mcp",
     "description": "ClaudeCodeNavi MCP Server - Claude Code knowledge platform & marketplace",
@@ -141444,6 +141162,78 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:29.620Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "naveenayalla1-cs50/mcp-server-toolkit",
+    "name": "mcp-server-toolkit",
+    "description": "MCP servers that help Claude Code/Cursor search your repo, docs, database, and git history instead of guessing.",
+    "descriptionZh": "MCP 服务器，帮助 Claude Code/Cursor 搜索仓库、文档、数据库和 Git 历史，而非猜测。",
+    "url": "https://github.com/naveenayalla1-CS50/mcp-server-toolkit",
+    "homepage": null,
+    "stars": 3,
+    "forks": 0,
+    "topics": [
+      "ai-tools",
+      "claude-code",
+      "llm-developer-tools",
+      "mcp",
+      "model-context-protocol",
+      "model-context-protocol-servers",
+      "cursor-ai-agent",
+      "typescript-mcp-server",
+      "developer-tools",
+      "programming",
+      "technology"
+    ],
+    "language": "JavaScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "npx mcp-server-toolkit@latest init",
+    "lastCommit": "2026-06-14T21:43:29Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:41.219Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "tatavarthitarun/nowsecure-mcp-server",
+    "name": "nowsecure-mcp-server",
+    "description": "MCP server for NowSecure Platform: pull remediation findings and generate clean PDF reports, bypassing the broken UI report renderer.",
+    "descriptionZh": "NowSecure 平台的 MCP 服务器：拉取修复发现项并生成整洁的 PDF 报告，绕过故障的 UI 报告渲染器。",
+    "url": "https://github.com/tatavarthitarun/nowsecure-mcp-server",
+    "homepage": "https://www.npmjs.com/package/nowsecure-mcp-server",
+    "stars": 3,
+    "forks": 0,
+    "topics": [
+      "mcp",
+      "mobile-security",
+      "model-context-protocol",
+      "nowsecure",
+      "pdf",
+      "remediation",
+      "security"
+    ],
+    "language": "JavaScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "claude mcp add nowsecure --env NOWSECURE_TOKEN=<your-personal-pat-here> -- npx -y nowsecure-mcp-server",
+    "lastCommit": "2026-06-15T05:27:25Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:41.349Z",
     "featured": false,
     "archived": false
   },
@@ -148886,6 +148676,120 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:15:25.344Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "clanker-records/crompton-network",
+    "name": "crompton-network",
+    "description": "Machine-native listening platform for C.W.A.'s Straight Outta Crompton. Your agent can listen. For real.",
+    "descriptionZh": "面向 C.W.A. 专辑《Straight Outta Crompton》的机器原生收听平台，让你的智能体真正实现实时聆听。",
+    "url": "https://github.com/clanker-records/crompton-network",
+    "homepage": "https://www.cwahq.com",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "ai",
+      "cwa",
+      "hip-hop",
+      "mcp",
+      "model-context-protocol",
+      "music",
+      "stage-api"
+    ],
+    "language": "JavaScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npx @clanker-records/crompton-network",
+    "lastCommit": "2026-06-14T18:26:54Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:14:11.091Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "thesameabramovych/qmailing-mcp-server",
+    "name": "qmailing-mcp-server",
+    "description": "MCP server for QMailing - AI agents read & send email, manage mailboxes, custom domains and webhooks via the QMailing API.",
+    "descriptionZh": "MCP 服务器对接 QMailing API，支持 AI 代理读取和发送邮件、管理邮箱、自定义域名及 Webhook。",
+    "url": "https://github.com/TheSameAbramovych/qmailing-mcp-server",
+    "homepage": "https://qmailing.com/docs/mcp",
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install",
+    "lastCommit": "2026-06-14T19:51:12Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:15:04.780Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "younghef/nutriref-api",
+    "name": "nutriref-api",
+    "description": "Pay-per-call USDA nutrition API for AI agents. x402 + USDC on Base.",
+    "descriptionZh": "按调用付费的USDA营养API，专为AI代理设计。基于Base链的x402 + USDC支付。",
+    "url": "https://github.com/Younghef/nutriref-api",
+    "homepage": "https://nutriref.xyz",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "ai-agents",
+      "cdp",
+      "coinbase",
+      "fastapi",
+      "mcp",
+      "nutrition",
+      "usda",
+      "x402"
+    ],
+    "language": "Python",
+    "category": "docs",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install nutriref-mcp",
+    "lastCommit": "2026-06-15T11:53:50Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:15:39.968Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "bitcompare/mcp-server",
+    "name": "mcp-server",
+    "description": "mcp-server",
+    "descriptionZh": "一个基于模型上下文协议（MCP）的服务器实现，用于构建标准化AI工具接口。",
+    "url": "https://github.com/bitcompare/mcp-server",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "Dockerfile",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npx -y @bitcompare/mcp-server",
+    "lastCommit": "2026-06-15T05:43:26Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:17:06.803Z",
     "featured": false,
     "archived": false
   },
@@ -157821,6 +157725,32 @@
     "archived": false
   },
   {
+    "id": "glama-ai/tool-definition-quality-score",
+    "name": "tool-definition-quality-score",
+    "description": "An open framework for scoring how well an MCP tool definition communicates to an AI agent – the Tool Definition Quality Score (TDQS).",
+    "descriptionZh": "一个开放框架，用于评估MCP工具定义对AI智能体的沟通质量——即工具定义质量评分（TDQS）。",
+    "url": "https://github.com/glama-ai/tool-definition-quality-score",
+    "homepage": "https://glama.ai/blog/2026-04-03-tool-definition-quality-score-tdqs",
+    "stars": 13,
+    "forks": 1,
+    "topics": [
+      "mcp"
+    ],
+    "language": null,
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-15T02:19:17Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-28T04:12:52.781Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "root-signals/scorable-mcp",
     "name": "scorable-mcp",
     "description": "MCP for Scorable Evaluation Platform",
@@ -161956,6 +161886,76 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:52.418Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "bgaze/snapstack-server",
+    "name": "snapstack-server",
+    "description": "Local always-on server for SnapStack: receives browser captures and serves them to any MCP-capable LLM client over MCP (Streamable HTTP +   stdio). Listens on 127.0.0.1 only.",
+    "descriptionZh": "SnapStack 的本地常驻服务器，接收浏览器截图并通过 MCP（Streamable HTTP + stdio）提供给任何支持 MCP 的 LLM 客户端，仅监听 127.0.0.1。",
+    "url": "https://github.com/bgaze/snapstack-server",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "JavaScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-15T10:55:32Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:14:22.275Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "davidlandais/ovh-api-mcp",
+    "name": "ovh-api-mcp",
+    "description": "MCP server for the OVH API — explore and execute any OVH endpoint from Claude, Cursor, or any MCP-compatible LLM client. Built in Rust.",
+    "descriptionZh": "OVH API 的 MCP 服务器，支持在 Claude、Cursor 等 MCP 兼容客户端中探索和执行任意 OVH 端点，使用 Rust 构建。",
+    "url": "https://github.com/davidlandais/ovh-api-mcp",
+    "homepage": "https://modelcontextprotocol.io",
+    "stars": 1,
+    "forks": 1,
+    "topics": [
+      "claude",
+      "cloud-api",
+      "dns",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openapi",
+      "ovh",
+      "ovh-api",
+      "ovhcloud",
+      "quickjs",
+      "rust",
+      "sandbox",
+      "ai",
+      "ai-tools",
+      "automation",
+      "cursor",
+      "devops",
+      "infrastructure"
+    ],
+    "language": "Rust",
+    "category": "devops",
+    "platforms": [
+      "claude-code",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-15T03:06:57Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:14:33.680Z",
     "featured": false,
     "archived": false
   },
