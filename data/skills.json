@@ -28277,38 +28277,6 @@
     "archived": false
   },
   {
-    "id": "rshirohima/unified-memory",
-    "name": "unified-memory",
-    "description": "Unified memory layer for Claude Code - persistent context across sessions.",
-    "descriptionZh": "为 Claude Code 提供统一记忆层，跨会话持久化上下文与决策，解决上一个会话讲过这个会话又忘的痛点。",
-    "url": "https://github.com/RShirohima/unified-memory",
-    "homepage": null,
-    "stars": 1450,
-    "forks": 88,
-    "topics": [
-      "claude-code",
-      "memory",
-      "context",
-      "agent-skills"
-    ],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [
-      "跨会话记忆",
-      "项目上下文管理"
-    ],
-    "installCmd": "git clone https://github.com/RShirohima/unified-memory ~/.claude/skills/memory",
-    "lastCommit": "2026-06-19T18:30:00Z",
-    "commits30d": 12,
-    "starGrowth30d": 95,
-    "firstSeen": "2026-02-08T00:00:00Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "modelcontextprotocol/kotlin-sdk",
     "name": "kotlin-sdk",
     "description": "The official Kotlin SDK for Model Context Protocol servers and clients. Maintained in collaboration with JetBrains",
@@ -30104,6 +30072,38 @@
     "commits30d": 300,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-24T02:13:31.955Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "rshirohima/unified-memory",
+    "name": "unified-memory",
+    "description": "Unified memory layer for Claude Code - persistent context across sessions.",
+    "descriptionZh": "为 Claude Code 提供统一记忆层，跨会话持久化上下文与决策，解决上一个会话讲过这个会话又忘的痛点。",
+    "url": "https://github.com/RShirohima/unified-memory",
+    "homepage": null,
+    "stars": 1450,
+    "forks": 88,
+    "topics": [
+      "claude-code",
+      "memory",
+      "context",
+      "agent-skills"
+    ],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [
+      "跨会话记忆",
+      "项目上下文管理"
+    ],
+    "installCmd": "git clone https://github.com/RShirohima/unified-memory ~/.claude/skills/memory",
+    "lastCommit": "2026-06-19T18:30:00Z",
+    "commits30d": 12,
+    "starGrowth30d": 95,
+    "firstSeen": "2026-02-08T00:00:00Z",
     "featured": false,
     "archived": false
   },
@@ -44024,30 +44024,6 @@
     "archived": false
   },
   {
-    "id": "anaisbetts/mcp-youtube",
-    "name": "mcp-youtube",
-    "description": "A Model-Context Protocol Server for YouTube",
-    "descriptionZh": "YouTube 的模型上下文协议服务器",
-    "url": "https://github.com/anaisbetts/mcp-youtube",
-    "homepage": null,
-    "stars": 536,
-    "forks": 64,
-    "topics": [],
-    "language": "JavaScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-19T18:43:14Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:18:32.235Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "ckreiling/mcp-server-docker",
     "name": "mcp-server-docker",
     "description": "MCP server for Docker",
@@ -51545,6 +51521,30 @@
     "commits30d": 56,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-23T02:19:22.745Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "anaisbetts/mcp-youtube",
+    "name": "mcp-youtube",
+    "description": "A Model-Context Protocol Server for YouTube",
+    "descriptionZh": "YouTube 的模型上下文协议服务器",
+    "url": "https://github.com/anaisbetts/mcp-youtube",
+    "homepage": null,
+    "stars": 536,
+    "forks": 64,
+    "topics": [],
+    "language": "JavaScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-19T18:43:14Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:18:32.235Z",
     "featured": false,
     "archived": false
   },
@@ -71961,35 +71961,6 @@
     "commits30d": 22,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:14:43.448Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "vectorize-io/vectorize-mcp-server",
-    "name": "vectorize-mcp-server",
-    "description": "Official Vectorize MCP Server",
-    "descriptionZh": "官方 Vectorize MCP 服务器，用于将数据转换为向量并集成到 AI 工作流中。",
-    "url": "https://github.com/vectorize-io/vectorize-mcp-server",
-    "homepage": "https://docs.vectorize.io/developer-guides/mcp-server/",
-    "stars": 109,
-    "forks": 27,
-    "topics": [
-      "mcp",
-      "mcp-server"
-    ],
-    "language": "JavaScript",
-    "category": "ai-ml",
-    "platforms": [
-      "cline",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "npx -y @vectorize-io/vectorize-mcp-server@latest",
-    "lastCommit": "2026-06-19T15:15:49Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:18:00.749Z",
     "featured": false,
     "archived": false
   },
@@ -99920,39 +99891,6 @@
     "archived": false
   },
   {
-    "id": "sebastiangilpinzon/colab-mcp",
-    "name": "colab-mcp",
-    "description": "Fixed & enhanced fork of Google's Colab MCP — tools visible at startup, GPU control, Windows support, no more 'Disconnected'",
-    "descriptionZh": "修复并增强 Google Colab MCP 分支：启动时显示工具、GPU 控制、支持 Windows、不再断开连接。",
-    "url": "https://github.com/SebastianGilPinzon/colab-mcp",
-    "homepage": null,
-    "stars": 12,
-    "forks": 5,
-    "topics": [
-      "claude-code",
-      "cursor",
-      "google-colab",
-      "gpu",
-      "llm-tools",
-      "mcp",
-      "model-context-protocol"
-    ],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "curl -LsSf https://astral.sh/uv/install.sh | sh",
-    "lastCommit": "2026-06-19T21:42:26Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:14:46.953Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "mumez/pharo-smalltalk-interop-mcp-server",
     "name": "pharo-smalltalk-interop-mcp-server",
     "description": "A local MCP server to communicate local Pharo Smalltalk image",
@@ -103846,32 +103784,6 @@
     "archived": false
   },
   {
-    "id": "izzzzzi/iztolkmcp",
-    "name": "izTolkMcp",
-    "description": "MCP server for Tolk smart contract compiler — compile, check, and deploy TON blockchain smart contracts from any MCP-compatible AI assistant",
-    "descriptionZh": "MCP 服务器集成 Tolk 智能合约编译器，可在任意兼容 MCP 的 AI 助手中编译、检查并部署 TON 区块链智能合约。",
-    "url": "https://github.com/izzzzzi/izTolkMcp",
-    "homepage": null,
-    "stars": 2,
-    "forks": 2,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "npx iz-tolk-mcp",
-    "lastCommit": "2026-06-19T22:42:57Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:24.218Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "vinvuk/apiverket-mcp",
     "name": "apiverket-mcp",
     "description": "MCP server for querying Swedish government data via Apiverket.se API",
@@ -107606,30 +107518,6 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-28T02:08:01.040Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "gologinapp/gologin-mcp",
-    "name": "gologin-mcp",
-    "description": "gologin-mcp",
-    "descriptionZh": "GoLogin MCP 服务器，通过 MCP 协议管理 GoLogin 浏览器配置文件，支持创建、更新、删除和列出配置文件。",
-    "url": "https://github.com/gologinapp/gologin-mcp",
-    "homepage": null,
-    "stars": 18,
-    "forks": 9,
-    "topics": [],
-    "language": "JavaScript",
-    "category": "ai-ml",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-19T11:39:47Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:44.301Z",
     "featured": false,
     "archived": false
   },
@@ -114295,6 +114183,35 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:41.073Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "vectorize-io/vectorize-mcp-server",
+    "name": "vectorize-mcp-server",
+    "description": "Official Vectorize MCP Server",
+    "descriptionZh": "官方 Vectorize MCP 服务器，用于将数据转换为向量并集成到 AI 工作流中。",
+    "url": "https://github.com/vectorize-io/vectorize-mcp-server",
+    "homepage": "https://docs.vectorize.io/developer-guides/mcp-server/",
+    "stars": 109,
+    "forks": 27,
+    "topics": [
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "JavaScript",
+    "category": "ai-ml",
+    "platforms": [
+      "cline",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "npx -y @vectorize-io/vectorize-mcp-server@latest",
+    "lastCommit": "2026-06-19T15:15:49Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:18:00.749Z",
     "featured": false,
     "archived": false
   },
@@ -130847,6 +130764,39 @@
     "archived": false
   },
   {
+    "id": "sebastiangilpinzon/colab-mcp",
+    "name": "colab-mcp",
+    "description": "Fixed & enhanced fork of Google's Colab MCP — tools visible at startup, GPU control, Windows support, no more 'Disconnected'",
+    "descriptionZh": "修复并增强 Google Colab MCP 分支：启动时显示工具、GPU 控制、支持 Windows、不再断开连接。",
+    "url": "https://github.com/SebastianGilPinzon/colab-mcp",
+    "homepage": null,
+    "stars": 12,
+    "forks": 5,
+    "topics": [
+      "claude-code",
+      "cursor",
+      "google-colab",
+      "gpu",
+      "llm-tools",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "curl -LsSf https://astral.sh/uv/install.sh | sh",
+    "lastCommit": "2026-06-19T21:42:26Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:14:46.953Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "antonio-mello-ai/mcp-proxmox",
     "name": "mcp-proxmox",
     "description": "MCP server for managing Proxmox VE clusters through AI assistants",
@@ -143327,6 +143277,32 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:18:46.255Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "izzzzzi/iztolkmcp",
+    "name": "izTolkMcp",
+    "description": "MCP server for Tolk smart contract compiler — compile, check, and deploy TON blockchain smart contracts from any MCP-compatible AI assistant",
+    "descriptionZh": "MCP 服务器集成 Tolk 智能合约编译器，可在任意兼容 MCP 的 AI 助手中编译、检查并部署 TON 区块链智能合约。",
+    "url": "https://github.com/izzzzzi/izTolkMcp",
+    "homepage": null,
+    "stars": 2,
+    "forks": 2,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "npx iz-tolk-mcp",
+    "lastCommit": "2026-06-19T22:42:57Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:24.218Z",
     "featured": false,
     "archived": false
   },
@@ -157242,6 +157218,30 @@
     "firstSeen": "2026-06-30T13:17:36.097Z",
     "featured": false,
     "archived": true
+  },
+  {
+    "id": "gologinapp/gologin-mcp",
+    "name": "gologin-mcp",
+    "description": "gologin-mcp",
+    "descriptionZh": "GoLogin MCP 服务器，通过 MCP 协议管理 GoLogin 浏览器配置文件，支持创建、更新、删除和列出配置文件。",
+    "url": "https://github.com/gologinapp/gologin-mcp",
+    "homepage": null,
+    "stars": 18,
+    "forks": 9,
+    "topics": [],
+    "language": "JavaScript",
+    "category": "ai-ml",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-19T11:39:47Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:44.301Z",
+    "featured": false,
+    "archived": false
   },
   {
     "id": "vasayxtx/mcp-prompt-engine",
