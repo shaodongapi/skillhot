@@ -38199,37 +38199,6 @@
     "archived": false
   },
   {
-    "id": "msnellings/claude-code-docs",
-    "name": "claude-code-docs",
-    "description": "Documentation generator skill for Claude Code - auto-extract API docs from code.",
-    "descriptionZh": "自动从代码注释与类型定义生成 API 文档，支持 Markdown 与 docusaurus 输出，适合中大型项目维护文档。",
-    "url": "https://github.com/msnellings/claude-code-docs",
-    "homepage": null,
-    "stars": 720,
-    "forks": 42,
-    "topics": [
-      "claude-code",
-      "documentation",
-      "api-docs"
-    ],
-    "language": "TypeScript",
-    "category": "docs",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [
-      "API 文档生成",
-      "代码注释整理"
-    ],
-    "installCmd": "claude skill install msnellings/claude-code-docs",
-    "lastCommit": "2026-06-21T13:00:00Z",
-    "commits30d": 9,
-    "starGrowth30d": 64,
-    "firstSeen": "2026-03-12T00:00:00Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "mobilereality/mdma",
     "name": "mdma",
     "description": "Interactive documents from Markdown. Extends MD with forms, approvals, webhooks, and more — built for next gen apps",
@@ -40496,39 +40465,6 @@
     "archived": false
   },
   {
-    "id": "contenthouse/blog-writer",
-    "name": "blog-writer",
-    "description": "Long-form blog writing skill - research, draft, edit, SEO optimize.",
-    "descriptionZh": "长文博客写作 Skill，自动做主题研究、写初稿、SEO 优化，输出可直接发布的 Markdown，适合技术博主。",
-    "url": "https://github.com/contenthouse/blog-writer",
-    "homepage": null,
-    "stars": 580,
-    "forks": 36,
-    "topics": [
-      "writing",
-      "blog",
-      "seo",
-      "content"
-    ],
-    "language": "Markdown",
-    "category": "content",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [
-      "技术博客",
-      "SEO 文章",
-      "内容运营"
-    ],
-    "installCmd": "claude skill install contenthouse/blog-writer",
-    "lastCommit": "2026-06-21T11:30:00Z",
-    "commits30d": 8,
-    "starGrowth30d": 51,
-    "firstSeen": "2026-04-25T00:00:00Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "joaoh82/rustunnel",
     "name": "rustunnel",
     "description": "Self-hosted, secure tunnel server in Rust. Expose local HTTP/HTTPS/TCP/UDP services to the public internet via TLS-encrypted WebSocket. Open-source, pay-as-you-go managed option, MCP server for AI agents.",
@@ -41003,6 +40939,37 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-04T02:23:22.488Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "msnellings/claude-code-docs",
+    "name": "claude-code-docs",
+    "description": "Documentation generator skill for Claude Code - auto-extract API docs from code.",
+    "descriptionZh": "自动从代码注释与类型定义生成 API 文档，支持 Markdown 与 docusaurus 输出，适合中大型项目维护文档。",
+    "url": "https://github.com/msnellings/claude-code-docs",
+    "homepage": null,
+    "stars": 720,
+    "forks": 42,
+    "topics": [
+      "claude-code",
+      "documentation",
+      "api-docs"
+    ],
+    "language": "TypeScript",
+    "category": "docs",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [
+      "API 文档生成",
+      "代码注释整理"
+    ],
+    "installCmd": "claude skill install msnellings/claude-code-docs",
+    "lastCommit": "2026-06-21T13:00:00Z",
+    "commits30d": 9,
+    "starGrowth30d": 64,
+    "firstSeen": "2026-03-12T00:00:00Z",
     "featured": false,
     "archived": false
   },
@@ -43593,6 +43560,39 @@
     "commits30d": 41,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-28T02:07:19.247Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "contenthouse/blog-writer",
+    "name": "blog-writer",
+    "description": "Long-form blog writing skill - research, draft, edit, SEO optimize.",
+    "descriptionZh": "长文博客写作 Skill，自动做主题研究、写初稿、SEO 优化，输出可直接发布的 Markdown，适合技术博主。",
+    "url": "https://github.com/contenthouse/blog-writer",
+    "homepage": null,
+    "stars": 580,
+    "forks": 36,
+    "topics": [
+      "writing",
+      "blog",
+      "seo",
+      "content"
+    ],
+    "language": "Markdown",
+    "category": "content",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [
+      "技术博客",
+      "SEO 文章",
+      "内容运营"
+    ],
+    "installCmd": "claude skill install contenthouse/blog-writer",
+    "lastCommit": "2026-06-21T11:30:00Z",
+    "commits30d": 8,
+    "starGrowth30d": 51,
+    "firstSeen": "2026-04-25T00:00:00Z",
     "featured": false,
     "archived": false
   },
@@ -85011,40 +85011,6 @@
     "archived": true
   },
   {
-    "id": "acedatacloud/nanobananamcp",
-    "name": "NanoBananaMCP",
-    "description": "MCP server for Nano Banana AI image generation and editing via Ace Data Cloud.",
-    "descriptionZh": "基于Ace Data Cloud的Nano Banana AI图像生成与编辑MCP服务器。",
-    "url": "https://github.com/AceDataCloud/NanoBananaMCP",
-    "homepage": "https://platform.acedata.cloud",
-    "stars": 6,
-    "forks": 1,
-    "topics": [
-      "ai-image",
-      "image-editing",
-      "image-generation",
-      "mcp-server",
-      "model-context-protocol",
-      "developer-tools"
-    ],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "pip install mcp-nanobanana-pro",
-    "lastCommit": "2026-06-21T23:12:27Z",
-    "commits30d": 9,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:14:08.167Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "mcp-telegram/mcp-telegram",
     "name": "mcp-telegram",
     "description": "Connect Telegram to Claude AI — messages, media, reactions, polls, scheduled messages & more. Hosted version: mcp-telegram.com (QR login, 30 sec setup). Built on GramJS/MTProto.",
@@ -86595,38 +86561,6 @@
     "commits30d": 2,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:14:48.007Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "goplausible/algorand-mcp",
-    "name": "algorand-mcp",
-    "description": "Algorand Local Model Context Protocol (Server & Client)",
-    "descriptionZh": "Algorand 本地模型上下文协议（服务器与客户端）",
-    "url": "https://github.com/GoPlausible/algorand-mcp",
-    "homepage": "https://GoPlausible.com",
-    "stars": 44,
-    "forks": 21,
-    "topics": [
-      "algorand",
-      "mcp",
-      "mcp-client",
-      "mcp-server",
-      "model-context-protocol"
-    ],
-    "language": "TypeScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g @goplausible/algorand-mcp",
-    "lastCommit": "2026-06-21T15:41:57Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:18:02.528Z",
     "featured": false,
     "archived": false
   },
@@ -89911,37 +89845,6 @@
     "archived": false
   },
   {
-    "id": "disentinel/grafema",
-    "name": "grafema",
-    "description": "Graph-based static analysis tool",
-    "descriptionZh": "基于图的静态分析工具",
-    "url": "https://github.com/Disentinel/grafema",
-    "homepage": "https://grafema.dev",
-    "stars": 36,
-    "forks": 2,
-    "topics": [
-      "cli",
-      "graph-database",
-      "graphs",
-      "mcp",
-      "static-analysis",
-      "vscode-extension"
-    ],
-    "language": "Rust",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npm install -g grafema",
-    "lastCommit": "2026-06-21T08:33:37Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:16:38.488Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "decodo/mcp-server",
     "name": "mcp-server",
     "description": "The Decodo MCP server which enables MCP clients to interface with services.",
@@ -90076,74 +89979,6 @@
     "commits30d": 7,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:16:39.792Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "acedatacloud/nanobananamcp",
-    "name": "NanoBananaMCP",
-    "description": "MCP server for Nano Banana AI image generation and editing via Ace Data Cloud.",
-    "descriptionZh": "基于Ace Data Cloud的Nano Banana AI图像生成与编辑MCP服务器。",
-    "url": "https://github.com/AceDataCloud/NanoBananaMCP",
-    "homepage": "https://platform.acedata.cloud",
-    "stars": 6,
-    "forks": 1,
-    "topics": [
-      "ai-image",
-      "image-editing",
-      "image-generation",
-      "mcp-server",
-      "model-context-protocol",
-      "developer-tools"
-    ],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "pip install mcp-nanobanana-pro",
-    "lastCommit": "2026-06-21T23:12:27Z",
-    "commits30d": 6,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-07-02T02:50:48.131Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "acedatacloud/nanobananamcp",
-    "name": "NanoBananaMCP",
-    "description": "MCP server for Nano Banana AI image generation and editing via Ace Data Cloud.",
-    "descriptionZh": "基于Ace Data Cloud的Nano Banana AI图像生成与编辑MCP服务器。",
-    "url": "https://github.com/AceDataCloud/NanoBananaMCP",
-    "homepage": "https://platform.acedata.cloud",
-    "stars": 6,
-    "forks": 1,
-    "topics": [
-      "ai-image",
-      "image-editing",
-      "image-generation",
-      "mcp-server",
-      "model-context-protocol",
-      "developer-tools"
-    ],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "pip install mcp-nanobanana-pro",
-    "lastCommit": "2026-06-21T23:12:27Z",
-    "commits30d": 6,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-07-01T02:58:37.922Z",
     "featured": false,
     "archived": false
   },
@@ -103245,41 +103080,6 @@
     "archived": false
   },
   {
-    "id": "alexzavialov/travel-art-mcp",
-    "name": "travel-art-mcp",
-    "description": "Model Context Protocol server for travel.art — art-tourism data (biennales, art fairs, museum visitor guides) exposed to AI agents over MCP. Live at https://mcp.travel.art/",
-    "descriptionZh": "为 travel.art 构建的 MCP 服务器，向 AI 智能体提供双年展、艺博会、博物馆导览等艺术旅游数据。",
-    "url": "https://github.com/alexzavialov/travel-art-mcp",
-    "homepage": "https://mcp.travel.art/",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "art",
-      "biennale",
-      "cloudflare-workers",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "museums",
-      "tourism",
-      "travel",
-      "art-tourism"
-    ],
-    "language": "TypeScript",
-    "category": "ai-ml",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install",
-    "lastCommit": "2026-06-21T20:46:13Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:14:08.966Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "tatsuju/opdstar-nhi-mcp",
     "name": "opdstar-nhi-mcp",
     "description": "Taiwan National Health Insurance (NHI) data for AI agents via Model Context Protocol. Powered by OPDSTAR (https://opdstar.com).",
@@ -103416,33 +103216,6 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:14:56.437Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "mahanuj/mcp-multi-db",
-    "name": "mcp-multi-db",
-    "description": "Read-only MCP server for querying PostgreSQL, MySQL, and SQLite from AI agents — multi-database, safe by default.",
-    "descriptionZh": "只读MCP服务器，支持AI代理查询PostgreSQL、MySQL和SQLite，多数据库，默认安全。",
-    "url": "https://github.com/mahAnuj/mcp-multi-db",
-    "homepage": null,
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "data",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": "npm install",
-    "lastCommit": "2026-06-21T08:57:23Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:15:26.621Z",
     "featured": false,
     "archived": false
   },
@@ -116755,6 +116528,40 @@
     "archived": false
   },
   {
+    "id": "acedatacloud/nanobananamcp",
+    "name": "NanoBananaMCP",
+    "description": "MCP server for Nano Banana AI image generation and editing via Ace Data Cloud.",
+    "descriptionZh": "基于Ace Data Cloud的Nano Banana AI图像生成与编辑MCP服务器。",
+    "url": "https://github.com/AceDataCloud/NanoBananaMCP",
+    "homepage": "https://platform.acedata.cloud",
+    "stars": 6,
+    "forks": 1,
+    "topics": [
+      "ai-image",
+      "image-editing",
+      "image-generation",
+      "mcp-server",
+      "model-context-protocol",
+      "developer-tools"
+    ],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "pip install mcp-nanobanana-pro",
+    "lastCommit": "2026-06-21T23:12:27Z",
+    "commits30d": 9,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:14:08.167Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "luminarylane/fal-mcp-server",
     "name": "fal-mcp-server",
     "description": "MCP server for Fal.ai - Generate images, videos, music and audio with Claude",
@@ -119128,6 +118935,38 @@
     "archived": false
   },
   {
+    "id": "goplausible/algorand-mcp",
+    "name": "algorand-mcp",
+    "description": "Algorand Local Model Context Protocol (Server & Client)",
+    "descriptionZh": "Algorand 本地模型上下文协议（服务器与客户端）",
+    "url": "https://github.com/GoPlausible/algorand-mcp",
+    "homepage": "https://GoPlausible.com",
+    "stars": 44,
+    "forks": 21,
+    "topics": [
+      "algorand",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "TypeScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g @goplausible/algorand-mcp",
+    "lastCommit": "2026-06-21T15:41:57Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:18:02.528Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "pragmar/mcp-server-webcrawl",
     "name": "mcp-server-webcrawl",
     "description": "MCP server tailored to connecting web crawler data and archives",
@@ -120791,6 +120630,105 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:31.490Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "disentinel/grafema",
+    "name": "grafema",
+    "description": "Graph-based static analysis tool",
+    "descriptionZh": "基于图的静态分析工具",
+    "url": "https://github.com/Disentinel/grafema",
+    "homepage": "https://grafema.dev",
+    "stars": 36,
+    "forks": 2,
+    "topics": [
+      "cli",
+      "graph-database",
+      "graphs",
+      "mcp",
+      "static-analysis",
+      "vscode-extension"
+    ],
+    "language": "Rust",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npm install -g grafema",
+    "lastCommit": "2026-06-21T08:33:37Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:16:38.488Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "acedatacloud/nanobananamcp",
+    "name": "NanoBananaMCP",
+    "description": "MCP server for Nano Banana AI image generation and editing via Ace Data Cloud.",
+    "descriptionZh": "基于Ace Data Cloud的Nano Banana AI图像生成与编辑MCP服务器。",
+    "url": "https://github.com/AceDataCloud/NanoBananaMCP",
+    "homepage": "https://platform.acedata.cloud",
+    "stars": 6,
+    "forks": 1,
+    "topics": [
+      "ai-image",
+      "image-editing",
+      "image-generation",
+      "mcp-server",
+      "model-context-protocol",
+      "developer-tools"
+    ],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "pip install mcp-nanobanana-pro",
+    "lastCommit": "2026-06-21T23:12:27Z",
+    "commits30d": 6,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-07-02T02:50:48.131Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "acedatacloud/nanobananamcp",
+    "name": "NanoBananaMCP",
+    "description": "MCP server for Nano Banana AI image generation and editing via Ace Data Cloud.",
+    "descriptionZh": "基于Ace Data Cloud的Nano Banana AI图像生成与编辑MCP服务器。",
+    "url": "https://github.com/AceDataCloud/NanoBananaMCP",
+    "homepage": "https://platform.acedata.cloud",
+    "stars": 6,
+    "forks": 1,
+    "topics": [
+      "ai-image",
+      "image-editing",
+      "image-generation",
+      "mcp-server",
+      "model-context-protocol",
+      "developer-tools"
+    ],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "pip install mcp-nanobanana-pro",
+    "lastCommit": "2026-06-21T23:12:27Z",
+    "commits30d": 6,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-07-01T02:58:37.922Z",
     "featured": false,
     "archived": false
   },
@@ -148183,6 +148121,68 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:15:25.344Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "alexzavialov/travel-art-mcp",
+    "name": "travel-art-mcp",
+    "description": "Model Context Protocol server for travel.art — art-tourism data (biennales, art fairs, museum visitor guides) exposed to AI agents over MCP. Live at https://mcp.travel.art/",
+    "descriptionZh": "为 travel.art 构建的 MCP 服务器，向 AI 智能体提供双年展、艺博会、博物馆导览等艺术旅游数据。",
+    "url": "https://github.com/alexzavialov/travel-art-mcp",
+    "homepage": "https://mcp.travel.art/",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "art",
+      "biennale",
+      "cloudflare-workers",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "museums",
+      "tourism",
+      "travel",
+      "art-tourism"
+    ],
+    "language": "TypeScript",
+    "category": "ai-ml",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install",
+    "lastCommit": "2026-06-21T20:46:13Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:14:08.966Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "mahanuj/mcp-multi-db",
+    "name": "mcp-multi-db",
+    "description": "Read-only MCP server for querying PostgreSQL, MySQL, and SQLite from AI agents — multi-database, safe by default.",
+    "descriptionZh": "只读MCP服务器，支持AI代理查询PostgreSQL、MySQL和SQLite，多数据库，默认安全。",
+    "url": "https://github.com/mahAnuj/mcp-multi-db",
+    "homepage": null,
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "data",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": "npm install",
+    "lastCommit": "2026-06-21T08:57:23Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:15:26.621Z",
     "featured": false,
     "archived": false
   },
