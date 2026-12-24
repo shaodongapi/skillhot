@@ -23748,39 +23748,6 @@
     "archived": false
   },
   {
-    "id": "chroma-core/skill-pack",
-    "name": "skill-pack",
-    "description": "Vector search skill pack for Claude Code powered by Chroma.",
-    "descriptionZh": "基于 Chroma 的向量检索技能包，让 Claude Code 对大型代码库/文档库做语义检索，找东西比 grep 准很多。",
-    "url": "https://github.com/chroma-core/skill-pack",
-    "homepage": "https://trychroma.com",
-    "stars": 1820,
-    "forks": 95,
-    "topics": [
-      "claude-code",
-      "vector-search",
-      "chroma",
-      "embeddings"
-    ],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [
-      "语义检索",
-      "代码库导航",
-      "RAG"
-    ],
-    "installCmd": "pip install chroma-skill-pack",
-    "lastCommit": "2026-06-26T11:20:00Z",
-    "commits30d": 16,
-    "starGrowth30d": 110,
-    "firstSeen": "2026-01-15T00:00:00Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "storybookjs/mcp",
     "name": "mcp",
     "description": "🤖",
@@ -25884,6 +25851,39 @@
     "commits30d": 382,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-21T02:11:46.076Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "chroma-core/skill-pack",
+    "name": "skill-pack",
+    "description": "Vector search skill pack for Claude Code powered by Chroma.",
+    "descriptionZh": "基于 Chroma 的向量检索技能包，让 Claude Code 对大型代码库/文档库做语义检索，找东西比 grep 准很多。",
+    "url": "https://github.com/chroma-core/skill-pack",
+    "homepage": "https://trychroma.com",
+    "stars": 1820,
+    "forks": 95,
+    "topics": [
+      "claude-code",
+      "vector-search",
+      "chroma",
+      "embeddings"
+    ],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [
+      "语义检索",
+      "代码库导航",
+      "RAG"
+    ],
+    "installCmd": "pip install chroma-skill-pack",
+    "lastCommit": "2026-06-26T11:20:00Z",
+    "commits30d": 16,
+    "starGrowth30d": 110,
+    "firstSeen": "2026-01-15T00:00:00Z",
     "featured": false,
     "archived": false
   },
@@ -28352,39 +28352,6 @@
     "archived": false
   },
   {
-    "id": "arxiv-reader/research-skill",
-    "name": "research-skill",
-    "description": "Arxiv paper reading and summarization skill for researchers.",
-    "descriptionZh": "论文阅读 Skill，自动下载 arxiv 论文、做结构化摘要、提取创新点与可复现细节，科研党福音。",
-    "url": "https://github.com/arxiv-reader/research-skill",
-    "homepage": null,
-    "stars": 1430,
-    "forks": 88,
-    "topics": [
-      "research",
-      "arxiv",
-      "paper",
-      "summarization"
-    ],
-    "language": "Python",
-    "category": "research",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [
-      "论文阅读",
-      "文献综述",
-      "研究笔记"
-    ],
-    "installCmd": "pip install arxiv-research-skill",
-    "lastCommit": "2026-06-26T19:00:00Z",
-    "commits30d": 14,
-    "starGrowth30d": 96,
-    "firstSeen": "2026-05-18T00:00:00Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "tencentcloudbase/cloudbase-ai-toolkit",
     "name": "CloudBase-AI-Toolkit",
     "description": "Backend for AI coding agents on CloudBase — database, auth, functions via Plugin, Skills & MCP.",
@@ -30073,6 +30040,39 @@
     "commits30d": 299,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-02T02:51:10.603Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "arxiv-reader/research-skill",
+    "name": "research-skill",
+    "description": "Arxiv paper reading and summarization skill for researchers.",
+    "descriptionZh": "论文阅读 Skill，自动下载 arxiv 论文、做结构化摘要、提取创新点与可复现细节，科研党福音。",
+    "url": "https://github.com/arxiv-reader/research-skill",
+    "homepage": null,
+    "stars": 1430,
+    "forks": 88,
+    "topics": [
+      "research",
+      "arxiv",
+      "paper",
+      "summarization"
+    ],
+    "language": "Python",
+    "category": "research",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [
+      "论文阅读",
+      "文献综述",
+      "研究笔记"
+    ],
+    "installCmd": "pip install arxiv-research-skill",
+    "lastCommit": "2026-06-26T19:00:00Z",
+    "commits30d": 14,
+    "starGrowth30d": 96,
+    "firstSeen": "2026-05-18T00:00:00Z",
     "featured": false,
     "archived": false
   },
@@ -33053,39 +33053,6 @@
     "archived": false
   },
   {
-    "id": "browser-base/automation-skill",
-    "name": "automation-skill",
-    "description": "Browser automation skill powered by Playwright - scrape, test, automate.",
-    "descriptionZh": "基于 Playwright 的浏览器自动化 Skill，让 Claude 写爬虫、E2E 测试、表单自动填写脚本，开箱即用。",
-    "url": "https://github.com/browser-base/automation-skill",
-    "homepage": null,
-    "stars": 980,
-    "forks": 64,
-    "topics": [
-      "automation",
-      "playwright",
-      "scraping",
-      "e2e"
-    ],
-    "language": "TypeScript",
-    "category": "automation",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [
-      "网页爬取",
-      "E2E 测试",
-      "RPA 任务"
-    ],
-    "installCmd": "npm install automation-skill",
-    "lastCommit": "2026-06-26T15:30:00Z",
-    "commits30d": 11,
-    "starGrowth30d": 75,
-    "firstSeen": "2026-05-05T00:00:00Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "wasmagent/wasmagent-js",
     "name": "wasmagent-js",
     "description": "Embedded agent runtime compliance layer — WASM sandbox, MCP firewall, capability manifests, verifiable rollouts, and trace-to-training export",
@@ -33117,36 +33084,6 @@
     "commits30d": 231,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-20T02:33:23.392Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "ref-tools/ref-tools-mcp",
-    "name": "ref-tools-mcp",
-    "description": "Helping coding agents never make mistakes working with public or private libraries without wasting the context window.",
-    "descriptionZh": "帮助编码代理在使用公共或私有库时避免错误，且不浪费上下文窗口。",
-    "url": "https://github.com/ref-tools/ref-tools-mcp",
-    "homepage": "http://ref.tools",
-    "stars": 1145,
-    "forks": 67,
-    "topics": [
-      "coding-agent",
-      "documentation-tool",
-      "mcp",
-      "mcp-server"
-    ],
-    "language": "TypeScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npm install",
-    "lastCommit": "2026-06-26T22:26:07Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:54.521Z",
     "featured": false,
     "archived": false
   },
@@ -35394,6 +35331,39 @@
     "archived": false
   },
   {
+    "id": "browser-base/automation-skill",
+    "name": "automation-skill",
+    "description": "Browser automation skill powered by Playwright - scrape, test, automate.",
+    "descriptionZh": "基于 Playwright 的浏览器自动化 Skill，让 Claude 写爬虫、E2E 测试、表单自动填写脚本，开箱即用。",
+    "url": "https://github.com/browser-base/automation-skill",
+    "homepage": null,
+    "stars": 980,
+    "forks": 64,
+    "topics": [
+      "automation",
+      "playwright",
+      "scraping",
+      "e2e"
+    ],
+    "language": "TypeScript",
+    "category": "automation",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [
+      "网页爬取",
+      "E2E 测试",
+      "RPA 任务"
+    ],
+    "installCmd": "npm install automation-skill",
+    "lastCommit": "2026-06-26T15:30:00Z",
+    "commits30d": 11,
+    "starGrowth30d": 75,
+    "firstSeen": "2026-05-05T00:00:00Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "datanika-io/datanika-core",
     "name": "datanika-core",
     "description": "Your entire data pipeline. One platform",
@@ -36456,6 +36426,36 @@
     "commits30d": 46,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-08T02:14:11.350Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "ref-tools/ref-tools-mcp",
+    "name": "ref-tools-mcp",
+    "description": "Helping coding agents never make mistakes working with public or private libraries without wasting the context window.",
+    "descriptionZh": "帮助编码代理在使用公共或私有库时避免错误，且不浪费上下文窗口。",
+    "url": "https://github.com/ref-tools/ref-tools-mcp",
+    "homepage": "http://ref.tools",
+    "stars": 1145,
+    "forks": 67,
+    "topics": [
+      "coding-agent",
+      "documentation-tool",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npm install",
+    "lastCommit": "2026-06-26T22:26:07Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:54.521Z",
     "featured": false,
     "archived": false
   },
@@ -48696,68 +48696,6 @@
     "commits30d": 69,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-03T02:26:07.808Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "mozilla/firefox-devtools-mcp",
-    "name": "firefox-devtools-mcp",
-    "description": "Model Context Protocol server for Firefox DevTools - enables AI assistants to inspect and control Firefox browser through the Remote Debugging Protocol",
-    "descriptionZh": "为 Firefox DevTools 构建的 MCP 服务器，支持 AI 助手通过远程调试协议检查和控制 Firefox 浏览器。",
-    "url": "https://github.com/mozilla/firefox-devtools-mcp",
-    "homepage": null,
-    "stars": 247,
-    "forks": 39,
-    "topics": [
-      "claude-code",
-      "firefox",
-      "mcp",
-      "mcp-server"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npx @modelcontextprotocol/inspector npx @mozilla/firefox-devtools-mcp@latest --start-url https://example.com --headless",
-    "lastCommit": "2026-06-26T15:06:40Z",
-    "commits30d": 22,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-07-01T02:58:39.164Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "mozilla/firefox-devtools-mcp",
-    "name": "firefox-devtools-mcp",
-    "description": "Model Context Protocol server for Firefox DevTools - enables AI assistants to inspect and control Firefox browser through the Remote Debugging Protocol",
-    "descriptionZh": "Firefox DevTools 的 MCP 服务器，让 AI 助手能通过远程调试协议检查和操控 Firefox 浏览器。",
-    "url": "https://github.com/mozilla/firefox-devtools-mcp",
-    "homepage": null,
-    "stars": 247,
-    "forks": 39,
-    "topics": [
-      "claude-code",
-      "firefox",
-      "mcp",
-      "mcp-server"
-    ],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cline",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npx @modelcontextprotocol/inspector npx @mozilla/firefox-devtools-mcp@latest --start-url https://example.com --headless",
-    "lastCommit": "2026-06-26T15:06:40Z",
-    "commits30d": 22,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:14:24.875Z",
     "featured": false,
     "archived": false
   },
@@ -63217,6 +63155,68 @@
     "commits30d": 29,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-17T02:14:20.650Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "mozilla/firefox-devtools-mcp",
+    "name": "firefox-devtools-mcp",
+    "description": "Model Context Protocol server for Firefox DevTools - enables AI assistants to inspect and control Firefox browser through the Remote Debugging Protocol",
+    "descriptionZh": "为 Firefox DevTools 构建的 MCP 服务器，支持 AI 助手通过远程调试协议检查和控制 Firefox 浏览器。",
+    "url": "https://github.com/mozilla/firefox-devtools-mcp",
+    "homepage": null,
+    "stars": 247,
+    "forks": 39,
+    "topics": [
+      "claude-code",
+      "firefox",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npx @modelcontextprotocol/inspector npx @mozilla/firefox-devtools-mcp@latest --start-url https://example.com --headless",
+    "lastCommit": "2026-06-26T15:06:40Z",
+    "commits30d": 22,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-07-01T02:58:39.164Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "mozilla/firefox-devtools-mcp",
+    "name": "firefox-devtools-mcp",
+    "description": "Model Context Protocol server for Firefox DevTools - enables AI assistants to inspect and control Firefox browser through the Remote Debugging Protocol",
+    "descriptionZh": "Firefox DevTools 的 MCP 服务器，让 AI 助手能通过远程调试协议检查和操控 Firefox 浏览器。",
+    "url": "https://github.com/mozilla/firefox-devtools-mcp",
+    "homepage": null,
+    "stars": 247,
+    "forks": 39,
+    "topics": [
+      "claude-code",
+      "firefox",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cline",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npx @modelcontextprotocol/inspector npx @mozilla/firefox-devtools-mcp@latest --start-url https://example.com --headless",
+    "lastCommit": "2026-06-26T15:06:40Z",
+    "commits30d": 22,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:14:24.875Z",
     "featured": false,
     "archived": false
   },
@@ -96665,41 +96665,6 @@
     "archived": false
   },
   {
-    "id": "teodorofodocrispin-cmyk/intelica-mcp",
-    "name": "intelica-mcp",
-    "description": "Competitive intelligence API for autonomous AI agents — pay-per-call via x402 on Base and Solana",
-    "descriptionZh": "面向自主AI代理的竞争情报API，基于Base和Solana链上x402协议按次付费调用。",
-    "url": "https://github.com/teodorofodocrispin-cmyk/intelica-mcp",
-    "homepage": "https://api.intelica.dev",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "a2a",
-      "ai-agents",
-      "competitive-intelligence",
-      "fastapi",
-      "llm",
-      "market-research",
-      "mpc",
-      "supabase",
-      "web3",
-      "x402"
-    ],
-    "language": "Python",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npx -y @smithery/cli install @teodorofodocrispin-cmyk/intelica-mcp",
-    "lastCommit": "2026-06-26T19:00:18Z",
-    "commits30d": 3,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-30T13:16:59.396Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "jayofemi/shikamaru",
     "name": "shikamaru",
     "description": "Provably correct day-count and accrued-interest calculations TypeScript library and MCP server.",
@@ -96884,58 +96849,6 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-07-03T02:25:59.550Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "mumez/pharo-smalltalk-interop-mcp-server",
-    "name": "pharo-smalltalk-interop-mcp-server",
-    "description": "A local MCP server to communicate local Pharo Smalltalk image",
-    "descriptionZh": "本地 MCP 服务器，用于与本地 Pharo Smalltalk 镜像通信。",
-    "url": "https://github.com/mumez/pharo-smalltalk-interop-mcp-server",
-    "homepage": null,
-    "stars": 12,
-    "forks": 10,
-    "topics": [
-      "mcp-server",
-      "pharo-smalltalk"
-    ],
-    "language": "Python",
-    "category": "coding",
-    "platforms": [
-      "claude-code",
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "uvx --from git+https://github.com/mumez/pharo-smalltalk-interop-mcp-server.git pharo-smalltalk-interop-mcp-server",
-    "lastCommit": "2026-06-26T15:24:43Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:16:14.627Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "make-software/cspr-trade-mcp",
-    "name": "cspr-trade-mcp",
-    "description": "cspr-trade-mcp",
-    "descriptionZh": "基于 CoinMarketCap 和 CoinGecko 的 MCP 服务器，提供加密货币实时价格、市值、涨跌幅等数据查询。",
-    "url": "https://github.com/make-software/cspr-trade-mcp",
-    "homepage": null,
-    "stars": 2,
-    "forks": 2,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "ui-design",
-    "platforms": [
-      "cursor"
-    ],
-    "useCases": [],
-    "installCmd": "npx clawhub@latest install cspr-trade-mcp",
-    "lastCommit": "2026-06-26T23:58:49Z",
-    "commits30d": 2,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:27.296Z",
     "featured": false,
     "archived": false
   },
@@ -98494,39 +98407,6 @@
     "archived": false
   },
   {
-    "id": "andywang1688/sql-query-mcp",
-    "name": "sql-query-mcp",
-    "description": "A general-purpose MCP server that lets AI work with multiple databases within clear boundaries.",
-    "descriptionZh": "通用MCP服务器，让AI在清晰边界内操作多个数据库。",
-    "url": "https://github.com/andyWang1688/sql-query-mcp",
-    "homepage": null,
-    "stars": 6,
-    "forks": 0,
-    "topics": [
-      "chatgpt",
-      "codex",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "mysql",
-      "postgresql",
-      "sql"
-    ],
-    "language": "Python",
-    "category": "data",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "pip install -e .",
-    "lastCommit": "2026-06-26T07:20:18Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:15:17.895Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "yannbrrd/simple_snowflake_mcp",
     "name": "simple_snowflake_mcp",
     "description": "simple_snowflake_mcp",
@@ -99414,30 +99294,6 @@
     "commits30d": 11,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-23T02:19:33.973Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "jhinresh/maiat-protocol",
-    "name": "maiat-protocol",
-    "description": "The trust layer for agentic commerce. Trust oracle for AI agents and tokens — powered by on-chain behavioral data, community reviews, and EAS attestations.",
-    "descriptionZh": "面向AI代理与代币的信任预言机，基于链上行为数据、社区评价与EAS认证，构建代理型商业的信任层。",
-    "url": "https://github.com/JhiNResH/maiat-protocol",
-    "homepage": "https://app.maiat.io/",
-    "stars": 3,
-    "forks": 1,
-    "topics": [],
-    "language": "TypeScript",
-    "category": "coding",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": "npm install",
-    "lastCommit": "2026-06-27T02:17:41Z",
-    "commits30d": 0,
-    "starGrowth30d": 1,
-    "firstSeen": "2026-06-30T13:17:21.205Z",
     "featured": false,
     "archived": false
   },
@@ -106642,43 +106498,6 @@
     "archived": false
   },
   {
-    "id": "forgemeshlabs/coinopai-mcp",
-    "name": "coinopai-mcp",
-    "description": "CoinOpAI MCP server for x402-powered crypto market intelligence, trade decision support, automation prompts, and paid agent workflows on Base.",
-    "descriptionZh": "CoinOpAI MCP服务器，基于x402协议，提供加密市场情报、交易决策支持、自动化提示及Base链上的付费代理工作流。",
-    "url": "https://github.com/forgemeshlabs/coinopai-mcp",
-    "homepage": "https://x402.coinopai.com",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "agent-commerce",
-      "ai-agents",
-      "crypto",
-      "forgemesh",
-      "mcp",
-      "model-context-protocol",
-      "monetization",
-      "x402",
-      "base",
-      "micropayments",
-      "signals",
-      "usdc"
-    ],
-    "language": "JavaScript",
-    "category": "ai-ml",
-    "platforms": [
-      "claude-code"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-26T17:14:01Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-06-28T04:12:54.568Z",
-    "featured": false,
-    "archived": false
-  },
-  {
     "id": "mambalabsdev/mcp-gtm-suite",
     "name": "mcp-gtm-suite",
     "description": "MCP server for the full Mamba Labs GTM Suite. All six GTM actors as tools in one server via Apify. Clay-ready output.",
@@ -106789,31 +106608,6 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-07-04T02:23:05.238Z",
-    "featured": false,
-    "archived": false
-  },
-  {
-    "id": "bishop81/imagedimensions-mcp",
-    "name": "imagedimensions-mcp",
-    "description": "MCP server that audits images on any web page — natural vs rendered dimensions, oversized-image detection, and format breakdown. Powered by imagedimensions.com.",
-    "descriptionZh": "为网页图片提供审计的MCP服务器：检测自然尺寸与渲染尺寸、超大图片及格式分布。由imagedimensions.com驱动。",
-    "url": "https://github.com/Bishop81/imagedimensions-mcp",
-    "homepage": "https://imagedimensions.com",
-    "stars": 0,
-    "forks": 0,
-    "topics": [],
-    "language": "JavaScript",
-    "category": "content",
-    "platforms": [
-      "cursor",
-      "windsurf"
-    ],
-    "useCases": [],
-    "installCmd": null,
-    "lastCommit": "2026-06-27T00:09:38Z",
-    "commits30d": 0,
-    "starGrowth30d": 0,
-    "firstSeen": "2026-07-14T02:03:52.442Z",
     "featured": false,
     "archived": false
   },
@@ -127840,6 +127634,41 @@
     "archived": false
   },
   {
+    "id": "teodorofodocrispin-cmyk/intelica-mcp",
+    "name": "intelica-mcp",
+    "description": "Competitive intelligence API for autonomous AI agents — pay-per-call via x402 on Base and Solana",
+    "descriptionZh": "面向自主AI代理的竞争情报API，基于Base和Solana链上x402协议按次付费调用。",
+    "url": "https://github.com/teodorofodocrispin-cmyk/intelica-mcp",
+    "homepage": "https://api.intelica.dev",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "a2a",
+      "ai-agents",
+      "competitive-intelligence",
+      "fastapi",
+      "llm",
+      "market-research",
+      "mpc",
+      "supabase",
+      "web3",
+      "x402"
+    ],
+    "language": "Python",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npx -y @smithery/cli install @teodorofodocrispin-cmyk/intelica-mcp",
+    "lastCommit": "2026-06-26T19:00:18Z",
+    "commits30d": 3,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-30T13:16:59.396Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "raychao-oao/pty-mcp",
     "name": "pty-mcp",
     "description": "MCP server for interactive terminal sessions — local shells, SSH, serial ports, and   persistent remote sessions",
@@ -128795,6 +128624,58 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:55.867Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "mumez/pharo-smalltalk-interop-mcp-server",
+    "name": "pharo-smalltalk-interop-mcp-server",
+    "description": "A local MCP server to communicate local Pharo Smalltalk image",
+    "descriptionZh": "本地 MCP 服务器，用于与本地 Pharo Smalltalk 镜像通信。",
+    "url": "https://github.com/mumez/pharo-smalltalk-interop-mcp-server",
+    "homepage": null,
+    "stars": 12,
+    "forks": 10,
+    "topics": [
+      "mcp-server",
+      "pharo-smalltalk"
+    ],
+    "language": "Python",
+    "category": "coding",
+    "platforms": [
+      "claude-code",
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "uvx --from git+https://github.com/mumez/pharo-smalltalk-interop-mcp-server.git pharo-smalltalk-interop-mcp-server",
+    "lastCommit": "2026-06-26T15:24:43Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:16:14.627Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "make-software/cspr-trade-mcp",
+    "name": "cspr-trade-mcp",
+    "description": "cspr-trade-mcp",
+    "descriptionZh": "基于 CoinMarketCap 和 CoinGecko 的 MCP 服务器，提供加密货币实时价格、市值、涨跌幅等数据查询。",
+    "url": "https://github.com/make-software/cspr-trade-mcp",
+    "homepage": null,
+    "stars": 2,
+    "forks": 2,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "ui-design",
+    "platforms": [
+      "cursor"
+    ],
+    "useCases": [],
+    "installCmd": "npx clawhub@latest install cspr-trade-mcp",
+    "lastCommit": "2026-06-26T23:58:49Z",
+    "commits30d": 2,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:27.296Z",
     "featured": false,
     "archived": false
   },
@@ -134525,6 +134406,39 @@
     "archived": false
   },
   {
+    "id": "andywang1688/sql-query-mcp",
+    "name": "sql-query-mcp",
+    "description": "A general-purpose MCP server that lets AI work with multiple databases within clear boundaries.",
+    "descriptionZh": "通用MCP服务器，让AI在清晰边界内操作多个数据库。",
+    "url": "https://github.com/andyWang1688/sql-query-mcp",
+    "homepage": null,
+    "stars": 6,
+    "forks": 0,
+    "topics": [
+      "chatgpt",
+      "codex",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "mysql",
+      "postgresql",
+      "sql"
+    ],
+    "language": "Python",
+    "category": "data",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "pip install -e .",
+    "lastCommit": "2026-06-26T07:20:18Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:15:17.895Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "sidneybissoli/ibge-br-mcp",
     "name": "ibge-br-mcp",
     "description": "MCP Server for IBGE APIs - Brazilian geographic, demographic and statistical data",
@@ -139803,6 +139717,30 @@
     "commits30d": 0,
     "starGrowth30d": 1,
     "firstSeen": "2026-06-30T13:17:29.620Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "jhinresh/maiat-protocol",
+    "name": "maiat-protocol",
+    "description": "The trust layer for agentic commerce. Trust oracle for AI agents and tokens — powered by on-chain behavioral data, community reviews, and EAS attestations.",
+    "descriptionZh": "面向AI代理与代币的信任预言机，基于链上行为数据、社区评价与EAS认证，构建代理型商业的信任层。",
+    "url": "https://github.com/JhiNResH/maiat-protocol",
+    "homepage": "https://app.maiat.io/",
+    "stars": 3,
+    "forks": 1,
+    "topics": [],
+    "language": "TypeScript",
+    "category": "coding",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": "npm install",
+    "lastCommit": "2026-06-27T02:17:41Z",
+    "commits30d": 0,
+    "starGrowth30d": 1,
+    "firstSeen": "2026-06-30T13:17:21.205Z",
     "featured": false,
     "archived": false
   },
@@ -161846,6 +161784,43 @@
     "archived": false
   },
   {
+    "id": "forgemeshlabs/coinopai-mcp",
+    "name": "coinopai-mcp",
+    "description": "CoinOpAI MCP server for x402-powered crypto market intelligence, trade decision support, automation prompts, and paid agent workflows on Base.",
+    "descriptionZh": "CoinOpAI MCP服务器，基于x402协议，提供加密市场情报、交易决策支持、自动化提示及Base链上的付费代理工作流。",
+    "url": "https://github.com/forgemeshlabs/coinopai-mcp",
+    "homepage": "https://x402.coinopai.com",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "agent-commerce",
+      "ai-agents",
+      "crypto",
+      "forgemesh",
+      "mcp",
+      "model-context-protocol",
+      "monetization",
+      "x402",
+      "base",
+      "micropayments",
+      "signals",
+      "usdc"
+    ],
+    "language": "JavaScript",
+    "category": "ai-ml",
+    "platforms": [
+      "claude-code"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-26T17:14:01Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-06-28T04:12:54.568Z",
+    "featured": false,
+    "archived": false
+  },
+  {
     "id": "gurupdf/gurupdf-mcp",
     "name": "gurupdf-mcp",
     "description": "Free MCP server to convert, compress & merge PDFs and 100+ file formats (Word, Excel, images, ebooks) from Claude, Cursor, VS Code & any AI agent. Powered by GuruPDF.",
@@ -162637,6 +162612,31 @@
     "commits30d": 0,
     "starGrowth30d": 0,
     "firstSeen": "2026-06-30T13:14:22.891Z",
+    "featured": false,
+    "archived": false
+  },
+  {
+    "id": "bishop81/imagedimensions-mcp",
+    "name": "imagedimensions-mcp",
+    "description": "MCP server that audits images on any web page — natural vs rendered dimensions, oversized-image detection, and format breakdown. Powered by imagedimensions.com.",
+    "descriptionZh": "为网页图片提供审计的MCP服务器：检测自然尺寸与渲染尺寸、超大图片及格式分布。由imagedimensions.com驱动。",
+    "url": "https://github.com/Bishop81/imagedimensions-mcp",
+    "homepage": "https://imagedimensions.com",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "JavaScript",
+    "category": "content",
+    "platforms": [
+      "cursor",
+      "windsurf"
+    ],
+    "useCases": [],
+    "installCmd": null,
+    "lastCommit": "2026-06-27T00:09:38Z",
+    "commits30d": 0,
+    "starGrowth30d": 0,
+    "firstSeen": "2026-07-14T02:03:52.442Z",
     "featured": false,
     "archived": false
   },
